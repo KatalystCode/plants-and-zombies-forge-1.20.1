@@ -1,0 +1,8 @@
+{
+ "mutations": [
+  {
+   "chance": 0.08,
+   "result": "plantz:explode_o_nut"
+  }
+ ]
+}

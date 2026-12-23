@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/sun_battery"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:battery_empty": 1
+   },
+   "model": "plantz:item/part/sun_battery_empty"
+  }
+ ]
+}

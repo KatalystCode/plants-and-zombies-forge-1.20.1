@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:zombat",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_goat",
+      "required": false
+    },
+    {
+      "id": "#plantz:zombie_robots",
+      "required": false
+    }
+  ]
+}

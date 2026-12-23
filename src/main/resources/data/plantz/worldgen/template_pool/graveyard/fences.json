@@ -1,0 +1,60 @@
+{
+ "name": "plantz:graveyard/fences",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence1",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence2",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence3",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence4",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence5",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/fence6",
+    "processors": "plantz:dry_land",
+    "projection": "terrain_matching"
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.4,
+ "downfall": 0,
+ "effects": {
+  "sky_color": 10071759,
+  "fog_color": 11255755,
+  "water_color": 6932941,
+  "water_fog_color": 329011,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "music": {
+   "sound": "plantz:music.gnome_space",
+   "min_delay": 6000,
+   "max_delay": 24000,
+   "replace_current_music": true
+  },
+  "particle": {
+   "options": {
+    "type": "minecraft:end_rod"
+   },
+   "probability": 0.001
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [
+   "minecraft:amethyst_geode"
+  ],
+  [],
+  [],
+  [],
+  [
+   "minecraft:ore_dirt",
+   "minecraft:ore_gravel",
+   "minecraft:ore_granite_upper",
+   "minecraft:ore_granite_lower",
+   "minecraft:ore_diorite_upper",
+   "minecraft:ore_diorite_lower",
+   "minecraft:ore_andesite_upper",
+   "minecraft:ore_andesite_lower",
+   "minecraft:ore_tuff",
+   "minecraft:ore_coal_upper",
+   "minecraft:ore_coal_lower",
+   "minecraft:ore_iron_upper",
+   "minecraft:ore_iron_middle",
+   "minecraft:ore_iron_small",
+   "minecraft:ore_gold",
+   "minecraft:ore_gold_lower",
+   "minecraft:ore_redstone",
+   "minecraft:ore_redstone_lower",
+   "minecraft:ore_diamond",
+   "minecraft:ore_diamond_large",
+   "minecraft:ore_diamond_buried",
+   "minecraft:ore_lapis",
+   "minecraft:ore_lapis_buried",
+   "minecraft:ore_copper",
+   "minecraft:underwater_magma",
+   "minecraft:disk_sand",
+   "minecraft:disk_clay",
+   "minecraft:disk_gravel"
+  ],
+  [],
+  [],
+  [
+   "plantz:future_crystals"
+  ],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:enderman",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 10
+   }
+  ],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {}
+}

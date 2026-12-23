@@ -1,0 +1,43 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:brainz_alloy_by_block"
+   }
+  },
+  "has_brainz_alloy": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "plantz:brainz_alloy"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_brainz_alloy"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:sun_battery",
+   "plantz:brainz_alloy_by_block",
+   "plantz:brainz_alloy_block",
+   "plantz:brainz_alloy_stairs",
+   "plantz:brainz_alloy_slab",
+   "plantz:reinforced_brainz_alloy_block",
+   "plantz:treaded_brainz_alloy_block",
+   "plantz:brainz_alloy_fence",
+   "plantz:brainz_alloy_door",
+   "plantz:brainz_alloy_trapdoor"
+  ]
+ }
+}

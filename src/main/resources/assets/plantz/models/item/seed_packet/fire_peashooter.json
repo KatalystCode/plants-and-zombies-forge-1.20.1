@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "plantz:item/seed_packet/tier_1", "layer1": "plantz:item/plant_icon/fire_peashooter"}}

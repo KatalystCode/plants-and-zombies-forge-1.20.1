@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:seashroom",
+      "required": false
+    },
+    {
+      "id": "plantz:tanglekelp",
+      "required": false
+    }
+  ]
+}

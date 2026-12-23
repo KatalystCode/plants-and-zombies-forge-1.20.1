@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:mowed",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_fume",
+      "required": false
+    },
+    {
+      "id": "plantz:wallnut_bowling",
+      "required": false
+    },
+    {
+      "id": "#plantz:is_electric",
+      "required": false
+    },
+    {
+      "id": "#plantz:is_energy",
+      "required": false
+    }
+  ]
+}

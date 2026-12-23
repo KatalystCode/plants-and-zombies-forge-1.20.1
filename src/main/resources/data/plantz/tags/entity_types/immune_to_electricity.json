@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:copper_golem",
+   "required": false
+  },
+  {
+   "id": "plantz:electric_peashooter",
+   "required": false
+  },
+  {
+   "id": "plantz:lightning_reed",
+   "required": false
+  },
+  {
+   "id": "plantz:electric_slide",
+   "required": false
+  }
+ ]
+}

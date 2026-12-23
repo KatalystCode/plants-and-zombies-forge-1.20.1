@@ -1,0 +1,47 @@
+{
+ "parent": "plantz:recipes/mailbox",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:mailbox"
+   }
+  },
+  "has_mailbox": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "tag": "plantz:mailboxes"
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_mailbox"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:white_mailbox",
+   "plantz:light_gray_mailbox",
+   "plantz:gray_mailbox",
+   "plantz:black_mailbox",
+   "plantz:brown_mailbox",
+   "plantz:red_mailbox",
+   "plantz:orange_mailbox",
+   "plantz:yellow_mailbox",
+   "plantz:lime_mailbox",
+   "plantz:green_mailbox",
+   "plantz:cyan_mailbox",
+   "plantz:light_blue_mailbox",
+   "plantz:blue_mailbox",
+   "plantz:purple_mailbox",
+   "plantz:magenta_mailbox",
+   "plantz:pink_mailbox"
+  ]
+ }
+}

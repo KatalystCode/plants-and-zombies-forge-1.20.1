@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:puffshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:fumeshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:scaredyshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:sunshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:hypnoshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:iceshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:doomshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:seashroom",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:send_mail",
+ "display": {
+  "icon": {
+   "item": "plantz:mailbox"
+  },
+  "title": {
+   "translate": "advancements.plantz.receive_hero_mail"
+  },
+  "description": {
+   "translate": "advancements.plantz.receive_hero_mail.description"
+  }
+ },
+ "criteria": {
+  "receive_hero_mail": {
+   "trigger": "plantz:receive_hero_mail"
+  }
+ }
+}

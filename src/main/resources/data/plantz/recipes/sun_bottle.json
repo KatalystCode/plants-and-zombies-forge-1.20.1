@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "***",
+  "*@*",
+  "***"
+ ],
+ "key": {
+  "@": {
+   "item": "minecraft:glass_bottle"
+  },
+  "*": {
+   "item": "plantz:sun"
+  }
+ },
+ "result": {
+  "item": "plantz:sun_bottle",
+  "count": 1
+ }
+}

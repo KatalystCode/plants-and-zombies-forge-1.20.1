@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:bypasses_invulnerability",
+      "required": false
+    },
+    {
+      "id": "minecraft:cramming",
+      "required": false
+    },
+    {
+      "id": "minecraft:drown",
+      "required": false
+    },
+    {
+      "id": "minecraft:dry_out",
+      "required": false
+    },
+    {
+      "id": "minecraft:freeze",
+      "required": false
+    },
+    {
+      "id": "minecraft:in_wall",
+      "required": false
+    },
+    {
+      "id": "minecraft:indirect_magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:outside_border",
+      "required": false
+    },
+    {
+      "id": "minecraft:starve",
+      "required": false
+    },
+    {
+      "id": "minecraft:thorns",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    }
+  ]
+}

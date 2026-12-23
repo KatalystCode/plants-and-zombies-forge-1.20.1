@@ -1,0 +1,27 @@
+{
+ "parent": "plantz:plant_pot_minecart",
+ "display": {
+  "icon": {
+   "item": "plantz:gardening_glove"
+  },
+  "title": {
+   "translate": "advancements.plantz.wallnut_bowling"
+  },
+  "description": {
+   "translate": "advancements.plantz.wallnut_bowling.description"
+  }
+ },
+ "criteria": {
+  "bowl": {
+   "trigger": "plantz:wallnut_bowling",
+   "conditions": {
+    "hit_count": 10
+   }
+  }
+ },
+ "requirements": [
+  [
+   "bowl"
+  ]
+ ]
+}

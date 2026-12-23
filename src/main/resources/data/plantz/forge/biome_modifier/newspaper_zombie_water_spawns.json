@@ -1,0 +1,13 @@
+{
+ "type": "plantz:add_spawns",
+ "biomes": "#plantz:zombie/water_spawns",
+ "category": "monster",
+ "spawners": [
+  {
+   "type": "plantz:newspaper_zombie",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

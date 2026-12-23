@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:chicken",
+  "minecraft:frog",
+  "minecraft:fox",
+  "minecraft:pig",
+  "minecraft:wolf",
+  {
+   "id": "minecraft:armadillo",
+   "required": false
+  }
+ ]
+}

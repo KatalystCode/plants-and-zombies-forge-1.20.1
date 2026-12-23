@@ -1,0 +1,38 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/browncoat/browncoat"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/browncoat_balloon"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 2
+   },
+   "model": "plantz:item/spawn_egg/browncoat_snowcoat"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 3
+   },
+   "model": "plantz:item/spawn_egg/browncoat_desert"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 4
+   },
+   "model": "plantz:item/spawn_egg/browncoat_buccaneer"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 5
+   },
+   "model": "plantz:item/spawn_egg/browncoat_vampire"
+  }
+ ]
+}

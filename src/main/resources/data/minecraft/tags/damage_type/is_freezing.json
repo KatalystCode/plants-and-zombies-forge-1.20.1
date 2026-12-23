@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:plant_freeze",
+      "required": false
+    }
+  ]
+}

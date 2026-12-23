@@ -1,0 +1,33 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/blueprint/blueprint",
+  "layer1": "plantz:item/blueprint/empty"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:machine": 0.09000000000000001
+   },
+   "model": "plantz:item/blueprint/zombie_turret"
+  },
+  {
+   "predicate": {
+    "plantz:machine": 0.19
+   },
+   "model": "plantz:item/blueprint/zombie_drone"
+  },
+  {
+   "predicate": {
+    "plantz:machine": 0.29
+   },
+   "model": "plantz:item/blueprint/electro_turret"
+  },
+  {
+   "predicate": {
+    "plantz:machine": 0.39
+   },
+   "model": "plantz:item/blueprint/lawn_mower"
+  }
+ ]
+}

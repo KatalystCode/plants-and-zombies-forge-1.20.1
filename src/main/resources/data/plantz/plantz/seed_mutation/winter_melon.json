@@ -1,0 +1,13 @@
+{
+ "mutations": [
+  {
+   "biome": "#plantz:plant/has_winter_melon",
+   "chance": 1.0,
+   "result": "plantz:winter_melon"
+  },
+  {
+   "chance": 0.15,
+   "result": "plantz:melonpult"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "type": "plantz:add_spawns",
+ "biomes": "#plantz:plant/has_melonpult",
+ "category": "ambient",
+ "spawners": [
+  {
+   "type": "plantz:melonpult",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

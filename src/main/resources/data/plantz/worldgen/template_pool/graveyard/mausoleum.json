@@ -1,0 +1,15 @@
+{
+ "name": "plantz:graveyard/mausoleum",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/mausoleum",
+    "processors": "plantz:drain",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

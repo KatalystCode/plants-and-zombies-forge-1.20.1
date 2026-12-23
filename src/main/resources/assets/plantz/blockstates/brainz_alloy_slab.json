@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "plantz:block/brainz_alloy_slab"
+  },
+  "type=double": {
+   "model": "plantz:block/brainz_alloy_block"
+  },
+  "type=top": {
+   "model": "plantz:block/brainz_alloy_slab_top"
+  }
+ }
+}

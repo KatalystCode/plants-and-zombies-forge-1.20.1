@@ -1,0 +1,35 @@
+{
+ "parent": "plantz:root",
+ "display": {
+  "icon": {
+   "item": "plantz:cone"
+  },
+  "title": {
+   "translate": "advancements.plantz.cone_head"
+  },
+  "description": {
+   "translate": "advancements.plantz.cone_head.description"
+  }
+ },
+ "criteria": {
+  "wearing_cone": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "player": {
+     "equipment": {
+      "head": {
+       "items": [
+        "plantz:cone"
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "wearing_cone"
+  ]
+ ]
+}

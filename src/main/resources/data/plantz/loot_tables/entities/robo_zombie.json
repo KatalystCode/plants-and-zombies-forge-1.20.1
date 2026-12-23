@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brainz_alloy",
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 5
+       },
+       "function": "minecraft:set_count"
+      }
+     ],
+     "conditions": [
+      {
+       "chance": 0.9,
+       "condition": "minecraft:random_chance"
+      }
+     ]
+    }
+   ],
+   "rolls": 1
+  }
+ ]
+}

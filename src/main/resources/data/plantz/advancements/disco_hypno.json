@@ -1,0 +1,22 @@
+{
+ "parent": "plantz:big_three",
+ "display": {
+  "icon": {
+   "item": "plantz:seed_packet",
+   "nbt": "{\"plantz:entity\":{id:\"plantz:hypnoshroom\"}}"
+  },
+  "title": {
+   "translate": "advancements.plantz.disco_hypno"
+  },
+  "description": {
+   "translate": "advancements.plantz.disco_hypno.description"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "criteria": {
+  "disco_hypno": {
+   "trigger": "plantz:disco_hypno"
+  }
+ }
+}

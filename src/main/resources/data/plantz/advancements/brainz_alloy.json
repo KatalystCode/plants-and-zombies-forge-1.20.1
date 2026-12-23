@@ -1,0 +1,22 @@
+{
+ "parent": "plantz:root",
+ "display": {
+  "icon": {
+   "item": "plantz:brainz_alloy"
+  },
+  "title": {
+   "translate": "advancements.plantz.brainz_alloy"
+  },
+  "description": {
+   "translate": "advancements.plantz.brainz_alloy.description"
+  }
+ },
+ "criteria": {
+  "craft_alloy": {
+   "trigger": "minecraft:recipe_crafted",
+   "conditions": {
+    "recipe_id": "plantz:brainz_alloy"
+   }
+  }
+ }
+}

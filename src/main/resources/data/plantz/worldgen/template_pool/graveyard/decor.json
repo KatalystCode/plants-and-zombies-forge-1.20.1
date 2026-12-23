@@ -1,0 +1,39 @@
+{
+ "name": "plantz:graveyard/decor",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 7,
+   "element": {
+    "element_type": "minecraft:empty_pool_element"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/decor/candle",
+    "processors": "plantz:drain",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/decor/candles",
+    "processors": "plantz:drain",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "plantz:graveyard/decor/loot_pot",
+    "processors": "plantz:drain",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

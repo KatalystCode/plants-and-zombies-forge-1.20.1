@@ -1,0 +1,71 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brain",
+     "weight": 1,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 5
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "chance": 0.4,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:taco",
+     "weight": 28,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 12,
+        "max": 24
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:loot_table",
+     "weight": 6,
+     "name": "plantz:marigold_colors"
+    },
+    {
+     "type": "minecraft:loot_table",
+     "weight": 15,
+     "name": "plantz:balloons"
+    },
+    {
+     "type": "minecraft:loot_table",
+     "weight": 6,
+     "name": "plantz:gnomes"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:lawn_flamingo",
+     "weight": 3
+    }
+   ]
+  }
+ ]
+}

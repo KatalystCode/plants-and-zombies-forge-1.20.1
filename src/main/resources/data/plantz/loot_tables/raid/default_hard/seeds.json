@@ -1,0 +1,44 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:sun_bottle",
+     "weight": 20,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 12
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:seed_packet",
+     "weight": 10,
+     "functions": [
+      {
+       "entity": "plantz:grave_buster",
+       "function": "plantz:set_seed_packet"
+      },
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 3
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

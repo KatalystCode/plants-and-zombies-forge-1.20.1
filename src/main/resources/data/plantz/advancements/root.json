@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "item": "plantz:sun"
+  },
+  "title": {
+   "translate": "advancements.plantz.root"
+  },
+  "description": {
+   "translate": "advancements.plantz.root.description"
+  },
+  "background": "plantz:textures/gui/advancements/background.png"
+ },
+ "criteria": {
+  "has_sun": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "plantz:sun"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

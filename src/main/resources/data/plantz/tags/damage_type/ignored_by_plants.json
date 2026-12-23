@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:cactus",
+      "required": false
+    },
+    {
+      "id": "#plantz:plant_damage",
+      "required": false
+    }
+  ]
+}

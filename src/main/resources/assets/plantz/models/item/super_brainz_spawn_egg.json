@@ -1,0 +1,20 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/super_brainz/super_brainz"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/super_brainz_toxic"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 2
+   },
+   "model": "plantz:item/spawn_egg/super_brainz_electro"
+  }
+ ]
+}

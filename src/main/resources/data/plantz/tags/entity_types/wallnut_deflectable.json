@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "minecraft:wind_charge",
+      "required": false
+    },
+    {
+      "id": "minecraft:breeze_wind_charge",
+      "required": false
+    },
+    {
+      "id": "minecraft:firework_rocket",
+      "required": false
+    },
+    {
+      "id": "#minecraft:arrows",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:read_newspaper",
+ "display": {
+  "icon": {
+   "item": "plantz:letter"
+  },
+  "title": {
+   "translate": "advancements.plantz.send_mail"
+  },
+  "description": {
+   "translate": "advancements.plantz.send_mail.description"
+  }
+ },
+ "criteria": {
+  "send_mail": {
+   "trigger": "plantz:send_mail"
+  }
+ }
+}

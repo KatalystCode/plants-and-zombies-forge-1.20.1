@@ -1,0 +1,113 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:sunflower",
+      "required": false
+    },
+    {
+      "id": "plantz:marigold",
+      "required": false
+    },
+    {
+      "id": "plantz:chomper",
+      "required": false
+    },
+    {
+      "id": "plantz:wallnut",
+      "required": false
+    },
+    {
+      "id": "plantz:explode_o_nut",
+      "required": false
+    },
+    {
+      "id": "plantz:cherrybomb",
+      "required": false
+    },
+    {
+      "id": "plantz:potatomine",
+      "required": false
+    },
+    {
+      "id": "plantz:repeater",
+      "required": false
+    },
+    {
+      "id": "plantz:ice_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:fire_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:electric_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:cactus",
+      "required": false
+    },
+    {
+      "id": "plantz:lightning_reed",
+      "required": false
+    },
+    {
+      "id": "plantz:cabbagepult",
+      "required": false
+    },
+    {
+      "id": "plantz:kernelpult",
+      "required": false
+    },
+    {
+      "id": "plantz:melonpult",
+      "required": false
+    },
+    {
+      "id": "plantz:winter_melon",
+      "required": false
+    },
+    {
+      "id": "plantz:coffeebean",
+      "required": false
+    },
+    {
+      "id": "plantz:bonkchoy",
+      "required": false
+    },
+    {
+      "id": "plantz:tanglekelp",
+      "required": false
+    },
+    {
+      "id": "plantz:grave_buster",
+      "required": false
+    },
+    {
+      "id": "plantz:pumpkin",
+      "required": false
+    },
+    {
+      "id": "plantz:squash",
+      "required": false
+    },
+    {
+      "id": "plantz:citron",
+      "required": false
+    },
+    {
+      "id": "plantz:royal_sunflower",
+      "required": false
+    },
+    {
+      "id": "#plantz:mushroom",
+      "required": false
+    }
+  ]
+}

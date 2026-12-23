@@ -1,0 +1,67 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brain",
+     "weight": 60,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 10
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "weight": 10,
+     "name": "plantz:balloons"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:cake",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:seed_packet",
+     "weight": 10,
+     "functions": [
+      {
+       "entity": "plantz:hypnoshroom",
+       "function": "plantz:set_seed_packet"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:party_hat",
+     "weight": 7
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:roller_skates",
+     "weight": 3
+    }
+   ],
+   "conditions": [
+    {
+     "chance": 0.45,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  }
+ ]
+}

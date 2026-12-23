@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:paint",
+      "required": false
+    },
+    {
+      "id": "#plantz:plant_damage",
+      "required": false
+    },
+    {
+      "id": "#plantz:is_electric",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:player",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:elder_guardian",
+      "required": false
+    },
+    {
+      "id": "minecraft:ravager",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:hoglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:zoglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:giant",
+      "required": false
+    },
+    {
+      "id": "minecraft:camel",
+      "required": false
+    },
+    {
+      "id": "minecraft:camel_husk",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_yeti",
+      "required": false
+    },
+    {
+      "id": "plantz:robo_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:super_brainz",
+      "required": false
+    },
+    {
+      "id": "plantz:gargantuar",
+      "required": false
+    },
+    {
+      "id": "#c:bosses",
+      "required": false
+    }
+  ]
+}

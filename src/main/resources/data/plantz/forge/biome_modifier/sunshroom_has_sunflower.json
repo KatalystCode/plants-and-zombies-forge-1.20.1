@@ -1,0 +1,13 @@
+{
+ "type": "plantz:add_spawns",
+ "biomes": "#plantz:plant/has_sunflower",
+ "category": "ambient",
+ "spawners": [
+  {
+   "type": "plantz:sunshroom",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 4
+  }
+ ]
+}

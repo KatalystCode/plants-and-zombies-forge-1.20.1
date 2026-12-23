@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "plantz:gravestone",
+   "required": false
+  },
+  {
+   "id": "#plantz:brainz_alloy_blocks",
+   "required": false
+  },
+  {
+   "id": "#plantz:mailbox",
+   "required": false
+  },
+  {
+   "id": "#plantz:garden_gnome_blocks",
+   "required": false
+  }
+ ]
+}

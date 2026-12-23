@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:gargantuar",
+      "required": false
+    },
+    {
+      "id": "plantz:electric_slide",
+      "required": false
+    },
+    {
+      "id": "plantz:baron_von_bats",
+      "required": false
+    },
+    {
+      "id": "#plantz:plant",
+      "required": false
+    },
+    {
+      "id": "#plantz:zombie_robots",
+      "required": false
+    },
+    {
+      "id": "#c:bosses",
+      "required": false
+    },
+    {
+      "id": "#forge:bosses",
+      "required": false
+    }
+  ]
+}

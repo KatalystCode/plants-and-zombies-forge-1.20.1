@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:robo_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_turret",
+      "required": false
+    },
+    {
+      "id": "plantz:electro_turret",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_drone",
+      "required": false
+    }
+  ]
+}

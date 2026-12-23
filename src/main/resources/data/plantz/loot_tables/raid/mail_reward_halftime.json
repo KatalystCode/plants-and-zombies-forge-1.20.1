@@ -1,0 +1,49 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:seed_packet",
+     "weight": 15,
+     "functions": [
+      {
+       "entity": "plantz:explode_o_nut",
+       "function": "plantz:set_seed_packet"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:enchanted_book",
+     "weight": 15,
+     "functions": [
+      {
+       "enchantments": {
+        "minecraft:protection": {
+         "type": "minecraft:uniform",
+         "min": 1,
+         "max": 3
+        }
+       },
+       "function": "minecraft:set_enchantments"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:football_helmet",
+     "weight": 5
+    }
+   ],
+   "conditions": [
+    {
+     "chance": 0.35,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  }
+ ]
+}

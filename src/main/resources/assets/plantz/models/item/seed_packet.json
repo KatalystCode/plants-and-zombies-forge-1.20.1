@@ -1,0 +1,314 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/seed_packet/tier_1"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:icon": 0.0
+   },
+   "model": "plantz:item/seed_packet/none"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.001
+   },
+   "model": "plantz:item/seed_packet/bonkchoy"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.002
+   },
+   "model": "plantz:item/seed_packet/cabbagepult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.003
+   },
+   "model": "plantz:item/seed_packet/cactus"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.004
+   },
+   "model": "plantz:item/seed_packet/cherrybomb"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.005
+   },
+   "model": "plantz:item/seed_packet/chomper"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.006
+   },
+   "model": "plantz:item/seed_packet/coffeebean"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.007
+   },
+   "model": "plantz:item/seed_packet/doomshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.008
+   },
+   "model": "plantz:item/seed_packet/electric_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.009
+   },
+   "model": "plantz:item/seed_packet/explode_o_nut"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.01
+   },
+   "model": "plantz:item/seed_packet/fire_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.011
+   },
+   "model": "plantz:item/seed_packet/fumeshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.012
+   },
+   "model": "plantz:item/seed_packet/grave_buster"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.013
+   },
+   "model": "plantz:item/seed_packet/hypnoshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.014
+   },
+   "model": "plantz:item/seed_packet/ice_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.015
+   },
+   "model": "plantz:item/seed_packet/iceshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.016
+   },
+   "model": "plantz:item/seed_packet/kernelpult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.017
+   },
+   "model": "plantz:item/seed_packet/lightning_reed"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.018
+   },
+   "model": "plantz:item/seed_packet/mannequin"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.019
+   },
+   "model": "plantz:item/seed_packet/marigold"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.02
+   },
+   "model": "plantz:item/seed_packet/melonpult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.021
+   },
+   "model": "plantz:item/seed_packet/peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.022
+   },
+   "model": "plantz:item/seed_packet/potatomine"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.023
+   },
+   "model": "plantz:item/seed_packet/puffshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.024
+   },
+   "model": "plantz:item/seed_packet/pumpkin"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.025
+   },
+   "model": "plantz:item/seed_packet/repeater"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.026
+   },
+   "model": "plantz:item/seed_packet/scaredyshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.027
+   },
+   "model": "plantz:item/seed_packet/seashroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.028
+   },
+   "model": "plantz:item/seed_packet/squash"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.029
+   },
+   "model": "plantz:item/seed_packet/sunflower"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.03
+   },
+   "model": "plantz:item/seed_packet/sunshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.031
+   },
+   "model": "plantz:item/seed_packet/tanglekelp"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.032
+   },
+   "model": "plantz:item/seed_packet/wallnut"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.033
+   },
+   "model": "plantz:item/seed_packet/winter_melon"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.034
+   },
+   "model": "plantz:item/seed_packet/marigold/black"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.035
+   },
+   "model": "plantz:item/seed_packet/marigold/blue"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.036
+   },
+   "model": "plantz:item/seed_packet/marigold/brown"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.037
+   },
+   "model": "plantz:item/seed_packet/marigold/cyan"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.038
+   },
+   "model": "plantz:item/seed_packet/marigold/gray"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.039
+   },
+   "model": "plantz:item/seed_packet/marigold/green"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.04
+   },
+   "model": "plantz:item/seed_packet/marigold/light_blue"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.041
+   },
+   "model": "plantz:item/seed_packet/marigold/light_gray"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.042
+   },
+   "model": "plantz:item/seed_packet/marigold/lime"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.043
+   },
+   "model": "plantz:item/seed_packet/marigold/magenta"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.044
+   },
+   "model": "plantz:item/seed_packet/marigold/orange"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.045
+   },
+   "model": "plantz:item/seed_packet/marigold/pink"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.046
+   },
+   "model": "plantz:item/seed_packet/marigold/purple"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.047
+   },
+   "model": "plantz:item/seed_packet/marigold/rainbow"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.048
+   },
+   "model": "plantz:item/seed_packet/marigold/red"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.049
+   },
+   "model": "plantz:item/seed_packet/marigold/white"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.05
+   },
+   "model": "plantz:item/seed_packet/marigold/yellow"
+  }
+ ]
+}

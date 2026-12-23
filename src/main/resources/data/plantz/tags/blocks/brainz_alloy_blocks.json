@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "plantz:brainz_alloy_block",
+  "plantz:smooth_brainz_alloy_block",
+  "plantz:treaded_brainz_alloy_block",
+  "plantz:reinforced_brainz_alloy_block",
+  "plantz:brainz_alloy_stairs",
+  "plantz:brainz_alloy_slab",
+  "plantz:brainz_alloy_fence",
+  "plantz:brainz_alloy_door",
+  "plantz:brainz_alloy_trapdoor"
+ ]
+}

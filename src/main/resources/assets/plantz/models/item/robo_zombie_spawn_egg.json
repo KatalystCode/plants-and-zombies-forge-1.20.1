@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/robo_zombie/robo_zombie"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/robo_zombie_general"
+  }
+ ]
+}

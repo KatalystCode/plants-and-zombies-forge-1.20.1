@@ -1,0 +1,37 @@
+{
+ "parent": "plantz:craft_plant_flag",
+ "display": {
+  "icon": {
+   "item": "plantz:taco"
+  },
+  "title": {
+   "translate": "advancements.plantz.taco_time"
+  },
+  "description": {
+   "translate": "advancements.plantz.taco_time.description"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "boss_1": {
+   "trigger": "plantz:boss_defeat",
+   "conditions": {
+    "boss_defeats": 1
+   }
+  },
+  "boss_2": {
+   "trigger": "plantz:boss_defeat",
+   "conditions": {
+    "boss_defeats": 2
+   }
+  }
+ },
+ "requirements": [
+  [
+   "boss_1"
+  ],
+  [
+   "boss_2"
+  ]
+ ]
+}

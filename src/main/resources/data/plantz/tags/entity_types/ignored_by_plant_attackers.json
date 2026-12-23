@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:potatomine",
+      "required": false
+    },
+    {
+      "id": "plantz:tanglekelp",
+      "required": false
+    },
+    {
+      "id": "plantz:grave_buster",
+      "required": false
+    },
+    {
+      "id": "plantz:pumpkin",
+      "required": false
+    },
+    {
+      "id": "plantz:coffeebean",
+      "required": false
+    }
+  ]
+}

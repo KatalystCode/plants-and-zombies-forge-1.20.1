@@ -1,0 +1,21 @@
+{
+ "parent": "plantz:grow_plant_seeds",
+ "display": {
+  "icon": {
+   "item": "plantz:seed_packet",
+   "nbt": "{\"plantz:entity\":{id:\"plantz:grave_buster\"}}"
+  },
+  "title": {
+   "translate": "advancements.plantz.grave_buster_bust"
+  },
+  "description": {
+   "translate": "advancements.plantz.grave_buster_bust.description"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "grave_buster_bust": {
+   "trigger": "plantz:grave_buster_bust"
+  }
+ }
+}

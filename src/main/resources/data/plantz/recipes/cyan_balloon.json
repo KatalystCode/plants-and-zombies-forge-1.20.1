@@ -1,0 +1,38 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "balloon_dye",
+ "ingredients": [
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "tag": "plantz:balloons"
+  },
+  {
+   "item": "minecraft:cyan_dye"
+  }
+ ],
+ "result": {
+  "item": "plantz:cyan_balloon",
+  "count": 8
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "minecraft:fishing",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:ducky_tube",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:group",
+     "children": [
+      {
+       "type": "minecraft:item",
+       "name": "plantz:watering_can",
+       "weight": 8
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "chance": 0.3,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:grow_plant_seeds",
+ "display": {
+  "icon": {
+   "item": "plantz:plant_pot_minecart"
+  },
+  "title": {
+   "translate": "advancements.plantz.plant_pot_minecart"
+  },
+  "description": {
+   "translate": "advancements.plantz.plant_pot_minecart.description"
+  }
+ },
+ "criteria": {
+  "plant_pot_minecart": {
+   "trigger": "plantz:plant_pot_minecart"
+  }
+ }
+}

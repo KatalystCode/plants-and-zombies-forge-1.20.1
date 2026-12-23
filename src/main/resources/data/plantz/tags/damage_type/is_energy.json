@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:energy",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_energy",
+      "required": false
+    }
+  ]
+}

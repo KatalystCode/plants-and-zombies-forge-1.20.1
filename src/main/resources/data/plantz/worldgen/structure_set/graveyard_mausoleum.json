@@ -1,0 +1,15 @@
+{
+ "structures": [
+  {
+   "structure": "plantz:graveyard_mausoleum",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 10,
+  "separation": 5,
+  "salt": 1649204714,
+  "frequency": 1.0
+ }
+}

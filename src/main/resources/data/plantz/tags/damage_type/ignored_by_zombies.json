@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:zombie_eat",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_smash",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_explode",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_electric",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_energy",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_trample",
+      "required": false
+    }
+  ]
+}

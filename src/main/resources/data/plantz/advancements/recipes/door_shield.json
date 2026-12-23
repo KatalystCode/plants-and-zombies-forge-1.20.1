@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:door_shield"
+   }
+  },
+  "has_ingredients": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "tag": "minecraft:doors"
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_ingredients"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:door_shield"
+  ]
+ }
+}

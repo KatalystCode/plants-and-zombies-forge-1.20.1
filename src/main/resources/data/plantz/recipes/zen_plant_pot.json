@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " @ ",
+  "*#*"
+ ],
+ "key": {
+  "@": {
+   "item": "plantz:plant_pot"
+  },
+  "#": {
+   "item": "minecraft:bamboo_slab"
+  },
+  "*": {
+   "item": "minecraft:bamboo"
+  }
+ },
+ "result": {
+  "item": "plantz:zen_plant_pot"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brainz_alloy",
+     "weight": 15,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 10
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond",
+     "weight": 10,
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 15
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:seed_packet",
+     "weight": 8,
+     "functions": [
+      {
+       "entity": "plantz:electric_peashooter",
+       "function": "plantz:set_seed_packet"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:seed_packet",
+     "weight": 7,
+     "functions": [
+      {
+       "entity": "plantz:lightning_reed",
+       "function": "plantz:set_seed_packet"
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "chance": 0.65,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  }
+ ]
+}

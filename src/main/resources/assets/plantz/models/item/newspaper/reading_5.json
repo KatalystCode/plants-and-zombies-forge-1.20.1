@@ -1,0 +1,14 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "plantz:item/newspaper/article_5"
+ },
+ "perspectives": {
+  "thirdperson_righthand": {
+   "parent": "plantz:item/newspaper/newspaper"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:item/newspaper/newspaper"
+  }
+ }
+}

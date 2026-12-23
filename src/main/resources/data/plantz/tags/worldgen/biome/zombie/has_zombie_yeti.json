@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:snowy_plains",
+      "required": false
+    },
+    {
+      "id": "minecraft:snowy_taiga",
+      "required": false
+    },
+    {
+      "id": "#c:is_cold",
+      "required": false
+    },
+    {
+      "id": "#forge:is_cold",
+      "required": false
+    }
+  ]
+}

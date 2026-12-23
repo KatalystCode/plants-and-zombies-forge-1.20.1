@@ -1,0 +1,274 @@
+{
+ "parent": "plantz:grave_buster_bust",
+ "display": {
+  "icon": {
+   "item": "plantz:seed_packet",
+   "nbt": "{\"plantz:entity\":{id:\"plantz:melonpult\"}}"
+  },
+  "title": {
+   "translate": "advancements.plantz.plant_all_plants"
+  },
+  "description": {
+   "translate": "advancements.plantz.plant_all_plants.description"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "sunflower": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:sunflower"
+    }
+   }
+  },
+  "marigold": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:marigold"
+    }
+   }
+  },
+  "peashooter": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:peashooter"
+    }
+   }
+  },
+  "wallnut": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:wallnut"
+    }
+   }
+  },
+  "explode_o_nut": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:explode_o_nut"
+    }
+   }
+  },
+  "chomper": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:chomper"
+    }
+   }
+  },
+  "cherrybomb": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:cherrybomb"
+    }
+   }
+  },
+  "potatomine": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:potatomine"
+    }
+   }
+  },
+  "repeater": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:repeater"
+    }
+   }
+  },
+  "ice_peashooter": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:ice_peashooter"
+    }
+   }
+  },
+  "fire_peashooter": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:fire_peashooter"
+    }
+   }
+  },
+  "electric_peashooter": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:electric_peashooter"
+    }
+   }
+  },
+  "cactus": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:cactus"
+    }
+   }
+  },
+  "lightning_reed": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:lightning_reed"
+    }
+   }
+  },
+  "cabbagepult": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:cabbagepult"
+    }
+   }
+  },
+  "kernelpult": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:kernelpult"
+    }
+   }
+  },
+  "melonpult": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:melonpult"
+    }
+   }
+  },
+  "winter_melon": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:winter_melon"
+    }
+   }
+  },
+  "bonkchoy": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:bonkchoy"
+    }
+   }
+  },
+  "tanglekelp": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:tanglekelp"
+    }
+   }
+  },
+  "puffshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:puffshroom"
+    }
+   }
+  },
+  "fumeshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:fumeshroom"
+    }
+   }
+  },
+  "scaredyshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:scaredyshroom"
+    }
+   }
+  },
+  "sunshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:sunshroom"
+    }
+   }
+  },
+  "hypnoshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:hypnoshroom"
+    }
+   }
+  },
+  "iceshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:iceshroom"
+    }
+   }
+  },
+  "doomshroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:doomshroom"
+    }
+   }
+  },
+  "seashroom": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:seashroom"
+    }
+   }
+  },
+  "coffeebean": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:coffeebean"
+    }
+   }
+  },
+  "grave_buster": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:grave_buster"
+    }
+   }
+  },
+  "pumpkin": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:pumpkin"
+    }
+   }
+  },
+  "squash": {
+   "trigger": "minecraft:tame_animal",
+   "conditions": {
+    "entity": {
+     "type": "plantz:squash"
+    }
+   }
+  }
+ }
+}

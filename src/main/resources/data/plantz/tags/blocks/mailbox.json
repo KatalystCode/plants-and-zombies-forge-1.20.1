@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  "plantz:black_mailbox",
+  "plantz:blue_mailbox",
+  "plantz:brown_mailbox",
+  "plantz:cyan_mailbox",
+  "plantz:gray_mailbox",
+  "plantz:green_mailbox",
+  "plantz:light_blue_mailbox",
+  "plantz:light_gray_mailbox",
+  "plantz:lime_mailbox",
+  "plantz:magenta_mailbox",
+  "plantz:mailbox",
+  "plantz:orange_mailbox",
+  "plantz:pink_mailbox",
+  "plantz:purple_mailbox",
+  "plantz:red_mailbox",
+  "plantz:yellow_mailbox"
+ ]
+}

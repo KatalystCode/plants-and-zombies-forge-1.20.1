@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:root",
+ "display": {
+  "icon": {
+   "item": "minecraft:copper_shovel"
+  },
+  "title": {
+   "translate": "advancements.plantz.relocation"
+  },
+  "description": {
+   "translate": "advancements.plantz.relocation.description"
+  }
+ },
+ "criteria": {
+  "relocate": {
+   "trigger": "plantz:relocate"
+  }
+ }
+}

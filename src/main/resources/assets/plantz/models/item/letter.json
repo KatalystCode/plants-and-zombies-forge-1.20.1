@@ -1,0 +1,15 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/letter_overlay",
+  "layer1": "plantz:item/letter"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:opened": 1
+   },
+   "model": "plantz:item/part/letter_opened"
+  }
+ ]
+}

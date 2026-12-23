@@ -1,0 +1,78 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:white_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:light_gray_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:gray_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:black_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brown_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:red_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:orange_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:magenta_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:yellow_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:lime_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:green_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:cyan_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:light_blue_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:blue_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:purple_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:magenta_balloon"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "plantz:pink_balloon"
+    }
+   ]
+  }
+ ]
+}

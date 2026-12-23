@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/gargantuar/gargantuar"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/gargantuar_pirate"
+  }
+ ]
+}

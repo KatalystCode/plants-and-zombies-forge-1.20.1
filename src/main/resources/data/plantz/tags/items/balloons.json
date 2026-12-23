@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:white_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:light_gray_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:gray_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:black_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:brown_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:red_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:orange_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:yellow_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:lime_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:green_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:cyan_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:light_blue_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:blue_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:purple_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:magenta_balloon",
+      "required": false
+    },
+    {
+      "id": "plantz:pink_balloon",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:browncoat",
+      "required": false
+    },
+    {
+      "id": "plantz:newspaper_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:digger_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:engineer_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_turret",
+      "required": false
+    },
+    {
+      "id": "plantz:electro_turret",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_drone",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_yeti",
+      "required": false
+    },
+    {
+      "id": "plantz:disco_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:backup_dancer",
+      "required": false
+    },
+    {
+      "id": "plantz:all_star",
+      "required": false
+    },
+    {
+      "id": "plantz:grave_digger",
+      "required": false
+    },
+    {
+      "id": "plantz:ra_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:soldier_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:robo_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:pirate_captain",
+      "required": false
+    },
+    {
+      "id": "plantz:pirate_captain_ghost",
+      "required": false
+    },
+    {
+      "id": "plantz:super_brainz",
+      "required": false
+    },
+    {
+      "id": "plantz:imp",
+      "required": false
+    },
+    {
+      "id": "plantz:gargantuar",
+      "required": false
+    },
+    {
+      "id": "plantz:electric_slide",
+      "required": false
+    },
+    {
+      "id": "plantz:baron_von_bats",
+      "required": false
+    },
+    {
+      "id": "plantz:zombat",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_goat",
+      "required": false
+    }
+  ]
+}

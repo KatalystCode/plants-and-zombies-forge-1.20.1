@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#plantz:plant_damage",
+      "required": false
+    },
+    {
+      "id": "#plantz:is_electric",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_energy",
+      "required": false
+    },
+    {
+      "id": "plantz:toxic",
+      "required": false
+    },
+    {
+      "id": "plantz:mowed",
+      "required": false
+    }
+  ]
+}

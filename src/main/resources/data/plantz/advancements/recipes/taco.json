@@ -1,0 +1,43 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:taco"
+   }
+  },
+  "has_ingredients": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "tag": "c:foods/leafy_green"
+     },
+     {
+      "tag": "c:crops/tomato"
+     },
+     {
+      "tag": "c:crops/onion"
+     },
+     {
+      "items": [
+       "minecraft:cooked_beef"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_ingredients"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:taco"
+  ]
+ }
+}

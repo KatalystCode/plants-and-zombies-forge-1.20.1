@@ -1,0 +1,3 @@
+{"replace":false,"values":["minecraft:armor_stand","minecraft:item_frame","minecraft:glow_item_frame","minecraft:boat","minecraft:chest_boat",
+ "minecraft:minecart","minecraft:chest_minecart","minecraft:furnace_minecart","minecraft:hopper_minecart","minecraft:tnt_minecart","minecraft:command_block_minecart","minecraft:spawner_minecart",
+ {"id":"plantz:lawn_mower","required":false}]}

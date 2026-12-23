@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "plantz:seed_packet",
+              "weight": 30,
+              "functions": [
+                {
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  },
+                  "function": "minecraft:set_count"
+                },
+                {
+                  "entity": "plantz:cherrybomb",
+                  "function": "plantz:set_seed_packet"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "plantz:seed_packet",
+              "weight": 20,
+              "functions": [
+                {
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  },
+                  "function": "minecraft:set_count"
+                },
+                {
+                  "entity": "plantz:doomshroom",
+                  "function": "plantz:set_seed_packet"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "chance": 0.35,
+          "condition": "minecraft:random_chance"
+        }
+      ]
+    }
+  ]
+}

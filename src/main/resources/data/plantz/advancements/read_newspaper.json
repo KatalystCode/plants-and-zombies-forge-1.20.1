@@ -1,0 +1,26 @@
+{
+ "parent": "plantz:root",
+ "display": {
+  "icon": {
+   "item": "plantz:newspaper"
+  },
+  "title": {
+   "translate": "advancements.plantz.read_newspaper"
+  },
+  "description": {
+   "translate": "advancements.plantz.read_newspaper.description"
+  }
+ },
+ "criteria": {
+  "read_newspaper": {
+   "trigger": "minecraft:using_item",
+   "conditions": {
+    "item": {
+     "items": [
+      "plantz:newspaper"
+     ]
+    }
+   }
+  }
+ }
+}

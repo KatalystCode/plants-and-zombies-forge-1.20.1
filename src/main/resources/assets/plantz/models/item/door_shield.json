@@ -1,0 +1,11 @@
+{
+ "parent": "plantz:item/door_shield/door_shield_entity",
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:blocking": 1
+   },
+   "model": "plantz:item/door_shield/door_shield_blocking_entity"
+  }
+ ]
+}

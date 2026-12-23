@@ -1,0 +1,23 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:bow",
+  "#minecraft:axes",
+  {
+   "id": "minecraft:mace",
+   "required": false
+  },
+  {
+   "id": "#minecraft:spears",
+   "required": false
+  },
+  {
+   "id": "#forge:tools/maces",
+   "required": false
+  },
+  {
+   "id": "#forge:tools/tridents",
+   "required": false
+  }
+ ]
+}

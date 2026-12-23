@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:relocation",
+ "display": {
+  "icon": {
+   "item": "plantz:watering_can"
+  },
+  "title": {
+   "translate": "advancements.plantz.grow_plant_seeds"
+  },
+  "description": {
+   "translate": "advancements.plantz.grow_plant_seeds.description"
+  }
+ },
+ "criteria": {
+  "grow_seeds": {
+   "trigger": "plantz:grow_seeds"
+  }
+ }
+}

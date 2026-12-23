@@ -1,0 +1,11 @@
+{
+ "parent": "plantz:block/brainz_flag_pole",
+ "texture_size": [
+  32,
+  32
+ ],
+ "textures": {
+  "0": "plantz:block/plantz_flag_block",
+  "particle": "plantz:block/plantz_flag_block"
+ }
+}

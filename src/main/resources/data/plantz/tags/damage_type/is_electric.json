@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:plant_electric",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_electric",
+      "required": false
+    },
+    {
+      "id": "plantz:electric_zap",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_lightning",
+      "required": false
+    }
+  ]
+}

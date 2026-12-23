@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:brain",
+     "functions": [
+      {
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 5
+       },
+       "function": "minecraft:set_count"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

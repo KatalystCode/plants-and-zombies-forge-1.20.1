@@ -1,0 +1,5 @@
+{
+ "type": "minecraft:max",
+ "argument1": "plantz:gnome_space/asteroids",
+ "argument2": "plantz:gnome_space/islands"
+}

@@ -1,0 +1,133 @@
+// Ported from upstream java/joshxviii/plantz/model/GnomeArmorModel.java (MPL-2.0). Changes: 1.20.1 model shape.
+package joshxviii.plantz.model;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.blaze3d.vertex.VertexConsumer;
+import joshxviii.plantz.entity.gnome.Gnome;
+import net.minecraft.client.model.EntityModel;
+import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.model.geom.PartPose;
+import net.minecraft.client.model.geom.builders.*;
+import net.minecraft.util.Mth;
+
+public class GnomeArmorModel extends EntityModel<Gnome> {
+	private final ModelPart root;
+
+	private ModelPart helmet = null;
+	private ModelPart chest = null;
+	private ModelPart chest_torso = null;
+	private ModelPart chest_arms = null;
+	private ModelPart chest_arm_L = null;
+	private ModelPart chest_arm_R = null;
+	private ModelPart leggings = null;
+	private ModelPart leggings_legs = null;
+	private ModelPart leggings_leg_L2 = null;
+	private ModelPart leggings_leg_R2 = null;
+	private ModelPart boots = null;
+	private ModelPart boot_R = null;
+	private ModelPart boot_L = null;
+
+	public GnomeArmorModel(ModelPart root) {
+		this.root = root;
+		if (root.hasChild("helmet")) this.helmet = root.getChild("helmet");
+		if (root.hasChild("chest")) {
+			this.chest = root.getChild("chest");
+			if (this.chest.hasChild("chest_torso")) {
+				this.chest_torso = this.chest.getChild("chest_torso");
+				if (this.chest_torso.hasChild("chest_arms")) {
+					this.chest_arms = this.chest_torso.getChild("chest_arms");
+					if (this.chest_arms.hasChild("chest_arm_L")) this.chest_arm_L = this.chest_arms.getChild("chest_arm_L");
+					if (this.chest_arms.hasChild("chest_arm_R")) this.chest_arm_R = this.chest_arms.getChild("chest_arm_R");
+				}
+			}
+		}
+		if (root.hasChild("leggings")) {
+			this.leggings = root.getChild("leggings");
+			if (this.leggings.hasChild("leggings_legs")) {
+				this.leggings_legs = this.leggings.getChild("leggings_legs");
+				if (this.leggings_legs.hasChild("leggings_leg_L2")) this.leggings_leg_L2 = this.leggings_legs.getChild("leggings_leg_L2");
+				if (this.leggings_legs.hasChild("leggings_leg_R2")) this.leggings_leg_R2 = this.leggings_legs.getChild("leggings_leg_R2");
+			}
+		}
+		if (root.hasChild("boots")) {
+			this.boots = root.getChild("boots");
+			if (this.boots.hasChild("boot_R")) this.boot_R = this.boots.getChild("boot_R");
+			if (this.boots.hasChild("boot_L")) this.boot_L = this.boots.getChild("boot_L");
+		}
+	}
+
+	public static LayerDefinition createHeadLayer() {
+		MeshDefinition meshdefinition = new MeshDefinition();
+		PartDefinition partdefinition = meshdefinition.getRoot();
+
+		PartDefinition helmet = partdefinition.addOrReplaceChild("helmet", CubeListBuilder.create().texOffs(7, 3).addBox(-2.5F, -4.75F, -2.5F, 2.0F, 1.0F, 5.0F, new CubeDeformation(0.0F))
+				.texOffs(3, 3).addBox(-0.5F, -4.75F, -2.5F, 3.0F, 1.0F, 5.0F, new CubeDeformation(0.0F))
+				.texOffs(20, 8).addBox(-2.5F, -3.75F, 1.5F, 5.0F, 2.0F, 1.0F, new CubeDeformation(0.0F))
+				.texOffs(5, 6).addBox(-2.5F, -3.75F, -1.5F, 1.0F, 2.0F, 3.0F, new CubeDeformation(0.0F))
+				.texOffs(11, 6).addBox(1.5F, -3.75F, -1.5F, 1.0F, 2.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 17.0F, 0.0F));
+
+		return LayerDefinition.create(meshdefinition, 64, 32);
+	}
+
+	public static LayerDefinition createChestLayer() {
+		MeshDefinition meshdefinition = new MeshDefinition();
+		PartDefinition partdefinition = meshdefinition.getRoot();
+
+		PartDefinition chest = partdefinition.addOrReplaceChild("chest", CubeListBuilder.create(), PartPose.offset(0.0F, 24.0F, 0.0F));
+
+		PartDefinition chest_torso = chest.addOrReplaceChild("chest_torso", CubeListBuilder.create().texOffs(22, 22).addBox(-2.5F, -4.0F, -1.5F, 5.0F, 3.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -3.0F, 0.0F));
+
+		PartDefinition chest_arms = chest_torso.addOrReplaceChild("chest_arms", CubeListBuilder.create(), PartPose.offset(0.0F, -3.0F, 0.0F));
+
+		PartDefinition chest_arm_L = chest_arms.addOrReplaceChild("chest_arm_L", CubeListBuilder.create().texOffs(2, 26).mirror().addBox(-0.5F, -1.0F, -1.5F, 3.0F, 3.0F, 3.0F, new CubeDeformation(0.1F)).mirror(false), PartPose.offset(2.0F, -1.0F, 0.0F));
+
+		PartDefinition chest_arm_R = chest_arms.addOrReplaceChild("chest_arm_R", CubeListBuilder.create().texOffs(2, 26).addBox(-2.5F, -1.0F, -2.0F, 3.0F, 3.0F, 3.0F, new CubeDeformation(0.1F)), PartPose.offset(-2.0F, -1.0F, 0.5F));
+
+
+		return LayerDefinition.create(meshdefinition, 64, 32);
+	}
+
+	public static LayerDefinition createLegsLayer() {
+		MeshDefinition meshdefinition = new MeshDefinition();
+		PartDefinition partdefinition = meshdefinition.getRoot();
+
+		PartDefinition leggings = partdefinition.addOrReplaceChild("leggings", CubeListBuilder.create().texOffs(19, 27).addBox(-2.5F, -4.0F, -1.5F, 5.0F, 1.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 24.0F, 0.0F));
+
+		PartDefinition leggings_legs = leggings.addOrReplaceChild("leggings_legs", CubeListBuilder.create(), PartPose.offset(0.0F, -3.0F, 0.0F));
+
+		PartDefinition leggings_leg_L2 = leggings_legs.addOrReplaceChild("leggings_leg_L2", CubeListBuilder.create().texOffs(2, 22).addBox(-1.5F, 0.0F, -1.5F, 3.0F, 2.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(1.0F, 0.0F, 0.0F));
+
+		PartDefinition leggings_leg_R2 = leggings_legs.addOrReplaceChild("leggings_leg_R2", CubeListBuilder.create().texOffs(2, 22).mirror().addBox(-1.5F, 0.0F, -1.5F, 3.0F, 2.0F, 3.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offset(-1.0F, 0.0F, 0.0F));
+
+
+		return LayerDefinition.create(meshdefinition, 64, 32);
+	}
+
+	public static LayerDefinition createBootsLayer() {
+		MeshDefinition meshdefinition = new MeshDefinition();
+		PartDefinition partdefinition = meshdefinition.getRoot();
+
+		PartDefinition boots = partdefinition.addOrReplaceChild("boots", CubeListBuilder.create(), PartPose.offset(0.0F, 24.0F, 0.0F));
+
+		PartDefinition boot_R = boots.addOrReplaceChild("boot_R", CubeListBuilder.create().texOffs(2, 26).addBox(-2.5F, -2.0F, -1.5F, 3.0F, 2.0F, 3.0F, new CubeDeformation(0.1F)), PartPose.offset(2.0F, 0.0F, 0.0F));
+
+		PartDefinition boot_L = boots.addOrReplaceChild("boot_L", CubeListBuilder.create().texOffs(2, 26).mirror().addBox(-2.5F, -2.0F, -1.5F, 3.0F, 2.0F, 3.0F, new CubeDeformation(0.1F)).mirror(false), PartPose.offset(0.0F, 0.0F, 0.0F));
+
+		return LayerDefinition.create(meshdefinition, 64, 32);
+	}
+
+	@Override
+	public void setupAnim(Gnome gnome, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch) {
+		if (helmet!=null) {
+			helmet.xRot = headPitch * (float) (Math.PI / 180.0);
+			helmet.yRot = netHeadYaw * (float) (Math.PI / 180.0);
+		}
+		if (chest_arm_L!=null) chest_arm_L.xRot = Mth.cos(limbSwing * 0.6662F) * 1.4F * limbSwingAmount;
+		if (chest_arm_R!=null) chest_arm_R.xRot = Mth.cos(limbSwing * 0.6662F + (float) Math.PI) * 1.4F * limbSwingAmount;
+	}
+
+	@Override
+	public void renderToBuffer(PoseStack pose, VertexConsumer buffer, int light, int overlay, float r, float g, float b, float a) {
+		root.render(pose, buffer, light, overlay, r, g, b, a);
+	}
+}

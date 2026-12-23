@@ -1,0 +1,40 @@
+{
+ "parent": "plantz:bigger_three",
+ "display": {
+  "icon": {
+   "item": "plantz:gargantuar_spawn_egg"
+  },
+  "title": {
+   "translate": "advancements.plantz.biggest_three"
+  },
+  "description": {
+   "translate": "advancements.plantz.biggest_three.description"
+  }
+ },
+ "criteria": {
+  "baron_von_bats": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:baron_von_bats"
+    }
+   }
+  },
+  "electric_slide": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:electric_slide"
+    }
+   }
+  },
+  "gargantuar": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:gargantuar"
+    }
+   }
+  }
+ }
+}

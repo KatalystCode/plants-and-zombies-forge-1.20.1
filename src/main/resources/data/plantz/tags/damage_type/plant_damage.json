@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:plant",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_freeze",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_fire",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_chomp",
+      "required": false
+    },
+    {
+      "id": "plantz:piercing_projectile",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_explode",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_fume",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_electric",
+      "required": false
+    },
+    {
+      "id": "plantz:wallnut_bowling",
+      "required": false
+    }
+  ]
+}

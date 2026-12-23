@@ -1,0 +1,47 @@
+{
+ "parent": "plantz:recipes/balloon",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:white_balloon_from_membrane"
+   }
+  },
+  "has_balloon": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "tag": "plantz:balloons"
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_balloon"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:white_balloon",
+   "plantz:light_gray_balloon",
+   "plantz:gray_balloon",
+   "plantz:black_balloon",
+   "plantz:brown_balloon",
+   "plantz:red_balloon",
+   "plantz:orange_balloon",
+   "plantz:yellow_balloon",
+   "plantz:lime_balloon",
+   "plantz:green_balloon",
+   "plantz:cyan_balloon",
+   "plantz:light_blue_balloon",
+   "plantz:blue_balloon",
+   "plantz:purple_balloon",
+   "plantz:magenta_balloon",
+   "plantz:pink_balloon"
+  ]
+ }
+}

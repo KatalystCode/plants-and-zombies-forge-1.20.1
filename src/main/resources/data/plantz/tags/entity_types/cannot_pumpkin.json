@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:pumpkin",
+      "required": false
+    },
+    {
+      "id": "#plantz:plantable_on_water",
+      "required": false
+    }
+  ]
+}

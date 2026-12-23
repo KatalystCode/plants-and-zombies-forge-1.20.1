@@ -1,0 +1,17 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "plantz:item/watering_can_filled"
+  }
+ },
+ "perspectives": {
+  "thirdperson_righthand": {
+   "parent": "plantz:block/watering_can_filled"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:block/watering_can_filled"
+  }
+ }
+}

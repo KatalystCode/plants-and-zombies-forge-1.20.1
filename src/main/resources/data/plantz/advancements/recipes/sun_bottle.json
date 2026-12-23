@@ -1,0 +1,34 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:sun_bottle"
+   }
+  },
+  "has_glass_bottle": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:glass_bottle"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_glass_bottle"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:sun_bottle"
+  ]
+ }
+}

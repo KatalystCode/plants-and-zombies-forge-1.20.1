@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:plant_pot",
+      "required": false
+    },
+    {
+      "id": "plantz:zen_plant_pot",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+modLoader="kotlinforforge"
+loaderVersion="[4.12,)"
+license="MPL-2.0"
+issueTrackerURL="https://github.com/KatalystCode/plants-and-zombies-forge-1.20.1/issues"
+
+[[mods]]
+modId="plantz"
+version="0.15.0"
+displayName="Plants & Zombies (Unofficial Forge Port)"
+logoFile="icon.png"
+authors="joshxviii, PopsicleNate, PatrikaVGM (original mod); KatalystCode (Forge 1.20.1 port)"
+displayURL="https://github.com/KatalystCode/plants-and-zombies-forge-1.20.1"
+description='''Unofficial Forge 1.20.1 port of Plants & Zombies by joshxviii (MPL-2.0). Not made or supported by the original authors: please report problems with this port here, not to them.
+Original mod: https://github.com/joshxviii/plants-and-zombies'''
+
+[[dependencies.plantz]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.plantz]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.plantz]]
+modId="vanillabackport"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.plantz]]
+modId="trials"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

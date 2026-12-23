@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "plantz:seed_packet",
+          "weight": 1,
+          "functions": [
+            {
+              "entity": "plantz:seashroom",
+              "function": "plantz:set_seed_packet"
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "chance": 0.075,
+          "condition": "minecraft:random_chance"
+        }
+      ]
+    }
+  ]
+}

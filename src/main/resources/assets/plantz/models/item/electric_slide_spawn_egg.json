@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/electric_slide/electric_slide"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/electric_slide_boogaloo"
+  }
+ ]
+}

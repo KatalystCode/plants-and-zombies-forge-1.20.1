@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "joshxviii.plantz.forge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "plantz.refmap.json",
+  "mixins": [
+    "ServerLevelMixin",
+    "EntityMixin",
+    "VillagerHostilesSensorMixin",
+    "MobAccessor",
+    "MobMixin",
+    "MultiNoiseBiomeSourceMixin",
+    "SurfaceSystemMixin",
+    "LivingEntityMixin",
+    "ServerPlayerAccessor",
+    "ZombieMixin",
+    "EnchantmentHelperMixin",
+    "CriteriaTriggersInvoker"
+  ],
+  "client": [
+    "client.ClientLevelMixin",
+    "client.GuiAccessor",
+    "client.HumanoidModelMixin",
+    "client.LightTextureMixin",
+    "client.ModelPartAccessor",
+    "client.LivingEntityRendererAccessor",
+    "client.LivingEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

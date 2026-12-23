@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:farmland",
+      "required": false
+    },
+    {
+      "id": "plantz:zen_plant_pot",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rich_soil_farmland",
+      "required": false
+    }
+  ]
+}

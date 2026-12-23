@@ -1,0 +1,31 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "plantz:item/sun_staff"
+  }
+ },
+ "perspectives": {
+  "firstperson_righthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand"
+  },
+  "firstperson_lefthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand"
+  },
+  "thirdperson_righthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand"
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:using": 1
+   },
+   "model": "plantz:item/staff/sun_staff_using"
+  }
+ ]
+}

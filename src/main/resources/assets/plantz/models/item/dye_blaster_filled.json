@@ -1,0 +1,7 @@
+{
+ "parent": "plantz:item/dye_blaster_empty",
+ "textures": {
+  "layer0": "plantz:item/dye_blaster_liquid",
+  "layer1": "plantz:item/dye_blaster_empty"
+ }
+}

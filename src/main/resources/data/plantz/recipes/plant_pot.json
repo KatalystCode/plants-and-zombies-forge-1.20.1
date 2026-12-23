@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " * ",
+  "#@#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:brick"
+  },
+  "@": {
+   "item": "minecraft:dirt"
+  },
+  "*": {
+   "item": "plantz:sun"
+  }
+ },
+ "result": {
+  "item": "plantz:plant_pot"
+ }
+}

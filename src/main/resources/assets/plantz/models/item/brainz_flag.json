@@ -1,0 +1,26 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "plantz:item/brainz_flag"
+  }
+ },
+ "perspectives": {
+  "thirdperson_righthand": {
+   "parent": "plantz:block/brainz_flag_block"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:block/brainz_flag_block"
+  },
+  "firstperson_righthand": {
+   "parent": "plantz:block/brainz_flag_block"
+  },
+  "firstperson_lefthand": {
+   "parent": "plantz:block/brainz_flag_block"
+  },
+  "head": {
+   "parent": "plantz:block/brainz_flag_block"
+  }
+ }
+}

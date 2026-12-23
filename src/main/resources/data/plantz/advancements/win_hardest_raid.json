@@ -1,0 +1,21 @@
+{
+ "parent": "plantz:win_zombie_raid",
+ "display": {
+  "icon": {
+   "item": "plantz:brainz_flag"
+  },
+  "title": {
+   "translate": "advancements.plantz.win_hardest_raid"
+  },
+  "description": {
+   "translate": "advancements.plantz.win_hardest_raid.description"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "criteria": {
+  "win_hardest_raid": {
+   "trigger": "plantz:win_hardest_raid"
+  }
+ }
+}

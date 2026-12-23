@@ -1,0 +1,14 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "plantz:item/football_helmet_item"
+  }
+ },
+ "perspectives": {
+  "head": {
+   "parent": "plantz:block/football_helmet"
+  }
+ }
+}

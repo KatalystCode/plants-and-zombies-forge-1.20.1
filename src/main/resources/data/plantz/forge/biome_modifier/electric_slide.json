@@ -1,0 +1,13 @@
+{
+ "type": "plantz:add_spawns",
+ "biomes": "#plantz:zombie/has_browncoat",
+ "category": "monster",
+ "spawners": [
+  {
+   "type": "plantz:electric_slide",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

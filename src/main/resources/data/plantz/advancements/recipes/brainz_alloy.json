@@ -1,0 +1,34 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "plantz:brainz_alloy_block"
+   }
+  },
+  "has_brainz_alloy_block": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "plantz:brainz_alloy_block"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_brainz_alloy_block"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "plantz:brainz_alloy_by_block"
+  ]
+ }
+}

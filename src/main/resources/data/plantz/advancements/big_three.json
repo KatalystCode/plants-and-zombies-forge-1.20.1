@@ -1,0 +1,40 @@
+{
+ "parent": "plantz:cone_head",
+ "display": {
+  "icon": {
+   "item": "plantz:football_helmet"
+  },
+  "title": {
+   "translate": "advancements.plantz.big_three"
+  },
+  "description": {
+   "translate": "advancements.plantz.big_three.description"
+  }
+ },
+ "criteria": {
+  "all_star": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:all_star"
+    }
+   }
+  },
+  "disco_zombie": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:disco_zombie"
+    }
+   }
+  },
+  "zombie_yeti": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:zombie_yeti"
+    }
+   }
+  }
+ }
+}

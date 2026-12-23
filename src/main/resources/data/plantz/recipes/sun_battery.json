@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "#@#",
+  "* *",
+  "#=#"
+ ],
+ "key": {
+  "#": {
+   "item": "plantz:brainz_alloy"
+  },
+  "=": {
+   "item": "plantz:reinforced_brainz_alloy_block"
+  },
+  "@": {
+   "item": "minecraft:daylight_detector"
+  },
+  "*": {
+   "item": "minecraft:glass"
+  }
+ },
+ "result": {
+  "item": "plantz:sun_battery",
+  "count": 1
+ }
+}

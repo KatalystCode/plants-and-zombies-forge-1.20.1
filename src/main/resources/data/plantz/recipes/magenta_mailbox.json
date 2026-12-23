@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "mailbox_dye",
+ "ingredients": [
+  {
+   "tag": "plantz:mailboxes"
+  },
+  {
+   "item": "minecraft:magenta_dye"
+  }
+ ],
+ "result": {
+  "item": "plantz:magenta_mailbox"
+ }
+}

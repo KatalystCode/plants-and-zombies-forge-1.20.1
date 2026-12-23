@@ -1,0 +1,19 @@
+{
+ "parent": "plantz:craft_plant_flag",
+ "display": {
+  "icon": {
+   "item": "plantz:brainz_flag"
+  },
+  "title": {
+   "translate": "advancements.plantz.win_zombie_raid"
+  },
+  "description": {
+   "translate": "advancements.plantz.win_zombie_raid.description"
+  }
+ },
+ "criteria": {
+  "win_zombie_raid": {
+   "trigger": "plantz:win_zombie_raid"
+  }
+ }
+}

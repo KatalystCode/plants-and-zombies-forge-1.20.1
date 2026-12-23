@@ -1,0 +1,50 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.5,
+ "downfall": 0,
+ "effects": {
+  "sky_color": 461590,
+  "fog_color": 1383211,
+  "water_color": 4159204,
+  "water_fog_color": 329011,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "music": {
+   "sound": "plantz:music.gnome_space",
+   "min_delay": 6000,
+   "max_delay": 24000,
+   "replace_current_music": true
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "plantz:brainzium_ore"
+  ],
+  [],
+  [],
+  [],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {}
+}

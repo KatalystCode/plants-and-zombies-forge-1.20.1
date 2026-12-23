@@ -1,0 +1,11 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "plantz:item/dye_blaster_filled"
+ },
+ "perspectives": {
+  "head": {
+   "parent": "plantz:block/dye_vat"
+  }
+ }
+}

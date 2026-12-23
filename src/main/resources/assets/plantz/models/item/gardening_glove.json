@@ -1,0 +1,243 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/handheld",
+  "textures": {
+   "layer0": "plantz:item/gardening_glove/open"
+  },
+  "display": {
+   "firstperson_righthand": {
+    "rotation": [
+     -20,
+     0,
+     0
+    ],
+    "translation": [
+     9.25,
+     -0.5,
+     -10.5
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -20,
+     -180,
+     0
+    ],
+    "translation": [
+     9.25,
+     -0.5,
+     -10.5
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "thirdperson_righthand": {
+   "parent": "plantz:item/gardening_glove/thirdperson"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:item/gardening_glove/thirdperson"
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:icon": 0.001
+   },
+   "model": "plantz:item/gardening_glove/hold_bonkchoy"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.002
+   },
+   "model": "plantz:item/gardening_glove/hold_cabbagepult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.003
+   },
+   "model": "plantz:item/gardening_glove/hold_cactus"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.004
+   },
+   "model": "plantz:item/gardening_glove/hold_cherrybomb"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.005
+   },
+   "model": "plantz:item/gardening_glove/hold_chomper"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.006
+   },
+   "model": "plantz:item/gardening_glove/hold_coffeebean"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.007
+   },
+   "model": "plantz:item/gardening_glove/hold_doomshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.008
+   },
+   "model": "plantz:item/gardening_glove/hold_electric_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.009
+   },
+   "model": "plantz:item/gardening_glove/hold_explode_o_nut"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.01
+   },
+   "model": "plantz:item/gardening_glove/hold_fire_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.011
+   },
+   "model": "plantz:item/gardening_glove/hold_fumeshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.012
+   },
+   "model": "plantz:item/gardening_glove/hold_grave_buster"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.013
+   },
+   "model": "plantz:item/gardening_glove/hold_hypnoshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.014
+   },
+   "model": "plantz:item/gardening_glove/hold_ice_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.015
+   },
+   "model": "plantz:item/gardening_glove/hold_iceshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.016
+   },
+   "model": "plantz:item/gardening_glove/hold_kernelpult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.017
+   },
+   "model": "plantz:item/gardening_glove/hold_lightning_reed"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.018
+   },
+   "model": "plantz:item/gardening_glove/hold_mannequin"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.019
+   },
+   "model": "plantz:item/gardening_glove/hold_marigold"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.02
+   },
+   "model": "plantz:item/gardening_glove/hold_melonpult"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.021
+   },
+   "model": "plantz:item/gardening_glove/hold_peashooter"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.022
+   },
+   "model": "plantz:item/gardening_glove/hold_potatomine"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.023
+   },
+   "model": "plantz:item/gardening_glove/hold_puffshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.024
+   },
+   "model": "plantz:item/gardening_glove/hold_pumpkin"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.025
+   },
+   "model": "plantz:item/gardening_glove/hold_repeater"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.026
+   },
+   "model": "plantz:item/gardening_glove/hold_scaredyshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.027
+   },
+   "model": "plantz:item/gardening_glove/hold_seashroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.028
+   },
+   "model": "plantz:item/gardening_glove/hold_squash"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.029
+   },
+   "model": "plantz:item/gardening_glove/hold_sunflower"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.03
+   },
+   "model": "plantz:item/gardening_glove/hold_sunshroom"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.031
+   },
+   "model": "plantz:item/gardening_glove/hold_tanglekelp"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.032
+   },
+   "model": "plantz:item/gardening_glove/hold_wallnut"
+  },
+  {
+   "predicate": {
+    "plantz:icon": 0.033
+   },
+   "model": "plantz:item/gardening_glove/hold_winter_melon"
+  }
+ ]
+}

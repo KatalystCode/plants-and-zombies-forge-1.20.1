@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:plant",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_freeze",
+      "required": false
+    },
+    {
+      "id": "plantz:plant_fire",
+      "required": false
+    }
+  ]
+}

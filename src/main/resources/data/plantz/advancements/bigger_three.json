@@ -1,0 +1,40 @@
+{
+ "parent": "plantz:big_three",
+ "display": {
+  "icon": {
+   "item": "plantz:pirate_captain_spawn_egg"
+  },
+  "title": {
+   "translate": "advancements.plantz.bigger_three"
+  },
+  "description": {
+   "translate": "advancements.plantz.bigger_three.description"
+  }
+ },
+ "criteria": {
+  "robo_zombie": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:robo_zombie"
+    }
+   }
+  },
+  "pirate_captain": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:pirate_captain"
+    }
+   }
+  },
+  "super_brainz": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "plantz:super_brainz"
+    }
+   }
+  }
+ }
+}

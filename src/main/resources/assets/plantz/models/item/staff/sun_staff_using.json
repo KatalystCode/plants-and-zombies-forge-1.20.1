@@ -1,0 +1,23 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "plantz:item/sun_staff"
+  }
+ },
+ "perspectives": {
+  "firstperson_righthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand_beam"
+  },
+  "firstperson_lefthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand_beam"
+  },
+  "thirdperson_righthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand_beam"
+  },
+  "thirdperson_lefthand": {
+   "parent": "plantz:item/staff/sun_staff_in_hand_beam"
+  }
+ }
+}

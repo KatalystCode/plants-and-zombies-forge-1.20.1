@@ -1,0 +1,30 @@
+{
+ "parent": "plantz:brainz_alloy",
+ "display": {
+  "icon": {
+   "item": "plantz:sun_battery",
+   "nbt": "{\"plantz:stored_sun\":{stored_sun:1}}"
+  },
+  "title": {
+   "translate": "advancements.plantz.solar_power"
+  },
+  "description": {
+   "translate": "advancements.plantz.solar_power.description"
+  }
+ },
+ "criteria": {
+  "has_sun_battery": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "plantz:sun_battery"
+      ],
+      "nbt": "{\"plantz:stored_sun\":{stored_sun:512}}"
+     }
+    ]
+   }
+  }
+ }
+}

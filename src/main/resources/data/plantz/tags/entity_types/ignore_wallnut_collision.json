@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:experience_orb",
+  "minecraft:item",
+  "plantz:sun",
+  "plantz:lawn_mower",
+  "#plantz:plant"
+ ]
+}

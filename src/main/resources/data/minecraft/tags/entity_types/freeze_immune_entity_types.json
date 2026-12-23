@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:ice_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:iceshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:winter_melon",
+      "required": false
+    },
+    {
+      "id": "plantz:zombie_yeti",
+      "required": false
+    }
+  ]
+}

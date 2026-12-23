@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plantz:item/spawn_egg/imp/imp"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:variant": 1
+   },
+   "model": "plantz:item/spawn_egg/imp_yeti"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 2
+   },
+   "model": "plantz:item/spawn_egg/imp_mummy"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 3
+   },
+   "model": "plantz:item/spawn_egg/imp_disco_ball"
+  },
+  {
+   "predicate": {
+    "plantz:variant": 4
+   },
+   "model": "plantz:item/spawn_egg/imp_pirate"
+  }
+ ]
+}

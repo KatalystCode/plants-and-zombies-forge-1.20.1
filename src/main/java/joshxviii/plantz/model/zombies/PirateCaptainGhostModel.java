@@ -1,0 +1,81 @@
+// Ported from upstream java/joshxviii/plantz/model/zombies/PirateCaptainGhostModel.java (MPL-2.0). Changes: 1.20.1 model shape (tools/port_zombie_model.py).
+package joshxviii.plantz.model.zombies;
+import joshxviii.plantz.entity.zombie.PazZombie;
+
+import joshxviii.plantz.animation.zombies.PirateCaptainGhostAnimation;
+import joshxviii.plantz.client.renderer.RenderingUtilsKt;
+import joshxviii.plantz.client.renderer.entity.zombie.PazZombieRenderState;
+import net.minecraft.client.model.geom.ModelLayerLocation;
+import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.model.geom.PartPose;
+import net.minecraft.client.model.geom.builders.*;
+import org.jetbrains.annotations.NotNull;
+
+import static joshxviii.plantz.UtilsKt.pazResource;
+
+public class PirateCaptainGhostModel<T extends PazZombie> extends PazZombieModel<T> {
+    public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(pazResource("pirate_captain_ghost"), "main");
+    private final joshxviii.plantz.compat.KeyframeAnimation idleAnimation;
+    ModelPart pirate_hat;
+
+    public PirateCaptainGhostModel(final ModelPart root) {
+        super(null, root);
+        this.idleAnimation = joshxviii.plantz.compat.KeyframeAnimation.bake(PirateCaptainGhostAnimation.idle, root.getChild("root"));
+        this.pirate_hat = RenderingUtilsKt.getChildOrNull(this.getHead(), "pirate_hat");
+    }
+
+    public static LayerDefinition createBodyLayer() {
+        MeshDefinition meshdefinition = new MeshDefinition();
+        PartDefinition partdefinition = meshdefinition.getRoot();
+
+        PartDefinition root = partdefinition.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offset(0.0F, 24.0F, 0.0F));
+
+        PartDefinition head = root.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 17).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.0F))
+                .texOffs(32, 17).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.5F)), PartPose.offset(0.0F, -24.0F, 0.0F));
+
+        PartDefinition pirate_hat = head.addOrReplaceChild("pirate_hat", CubeListBuilder.create().texOffs(2, 0).addBox(-6.0F, -7.0F, -5.0F, 12.0F, 7.0F, 10.0F, new CubeDeformation(0.0F))
+                .texOffs(0, 33).addBox(-4.0F, -4.0F, -4.0F, 8.0F, 3.0F, 8.0F, new CubeDeformation(0.5F)), PartPose.offset(0.0F, -5.0F, 0.0F));
+
+        PartDefinition beard = head.addOrReplaceChild("beard", CubeListBuilder.create(), PartPose.offset(0.0F, 4.0F, -8.0F));
+
+        PartDefinition cube_r1 = beard.addOrReplaceChild("cube_r1", CubeListBuilder.create().texOffs(64, 23).addBox(-5.0F, -2.1F, -0.85F, 10.0F, 4.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, -2.75F, 4.0F, -0.3927F, 0.0F, 0.0F));
+
+        PartDefinition hat = head.addOrReplaceChild("hat", CubeListBuilder.create(), PartPose.offset(0.0F, -8.0F, 0.0F));
+
+        PartDefinition body = root.addOrReplaceChild("body", CubeListBuilder.create().texOffs(32, 33).addBox(-4.0F, 0.0F, -2.0F, 8.0F, 12.0F, 4.0F, new CubeDeformation(0.0F))
+                .texOffs(0, 46).addBox(-4.0F, 0.0F, -2.0F, 8.0F, 12.0F, 4.0F, new CubeDeformation(0.25F)), PartPose.offset(0.0F, -24.0F, 0.0F));
+
+        PartDefinition right_arm = root.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(48, 0).addBox(-3.0F, -2.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F))
+                .texOffs(24, 49).addBox(-3.0F, -2.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.25F)), PartPose.offset(-5.0F, -22.0F, 0.0F));
+
+        PartDefinition left_arm = root.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(40, 49).addBox(-1.0F, -2.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F))
+                .texOffs(56, 33).addBox(-1.0F, -2.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.25F)), PartPose.offset(5.0F, -22.0F, 0.0F));
+
+        PartDefinition hook = left_arm.addOrReplaceChild("hook", CubeListBuilder.create(), PartPose.offset(-10.0F, 0.0F, 0.0F));
+
+        PartDefinition cube_r2 = hook.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(48, 65).mirror().addBox(0.0F, -2.0F, -2.0F, 0.0F, 4.0F, 4.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offsetAndRotation(11.0F, 12.0F, 0.0F, 0.0F, 0.7854F, 0.0F));
+
+        PartDefinition right_leg = root.addOrReplaceChild("right_leg", CubeListBuilder.create().texOffs(64, 0).addBox(-4.1F, 0.0F, -2.0F, 8.0F, 7.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(0.1F, -12.0F, 0.0F));
+
+        PartDefinition left_leg = root.addOrReplaceChild("left_leg", CubeListBuilder.create(), PartPose.offset(0.1F, -12.0F, 0.0F));
+
+        // 1.20.1: HumanoidModel needs "hat" beside "head"
+
+        root.addOrReplaceChild("hat", CubeListBuilder.create(), PartPose.ZERO);
+
+        return LayerDefinition.create(meshdefinition, 128, 128);
+    }
+
+    @Override
+    public void setupAnim(final PazZombieRenderState state) {
+        super.setupAnim(state);
+        mainRoot.getAllParts().forEach(ModelPart::resetPose);
+        if (this.pirate_hat != null) this.pirate_hat.visible = state.getHeadEmpty();
+        this.head.xRot = state.xRot * (float) (Math.PI / 180.0);
+        this.head.yRot = state.yRot * (float) (Math.PI / 180.0);
+
+        float animationPos = state.walkAnimationPos;
+        float animationSpeed = state.walkAnimationSpeed;
+        idleAnimation.applyWalk(animationPos+state.ageInTicks, animationSpeed+0.2f, 1.0f, 1.5f);
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:gnome",
+      "required": false
+    },
+    {
+      "id": "plantz:super_brainz",
+      "required": false
+    },
+    {
+      "id": "plantz:imp",
+      "required": false
+    },
+    {
+      "id": "plantz:baron_von_bats",
+      "required": false
+    },
+    {
+      "id": "plantz:lawn_mower",
+      "required": false
+    },
+    {
+      "id": "#plantz:plant",
+      "required": false
+    },
+    {
+      "id": "#plantz:zombie_robots",
+      "required": false
+    }
+  ]
+}

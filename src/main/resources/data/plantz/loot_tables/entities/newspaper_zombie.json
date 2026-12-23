@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "plantz:newspaper"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_properties",
+     "entity": "killer",
+     "predicate": {
+      "type": "#plantz:drop_loot_when_killed_by"
+     }
+    },
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.05
+    }
+   ]
+  }
+ ]
+}

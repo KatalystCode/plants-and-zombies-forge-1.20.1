@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#plantz:zombie/common_spawns",
+      "required": false
+    }
+  ]
+}

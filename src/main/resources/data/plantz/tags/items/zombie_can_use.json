@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:shield",
+      "required": false
+    },
+    {
+      "id": "plantz:door_shield",
+      "required": false
+    },
+    {
+      "id": "plantz:newspaper",
+      "required": false
+    }
+  ]
+}

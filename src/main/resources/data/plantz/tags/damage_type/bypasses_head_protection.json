@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:bypasses_shield",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_player_attack",
+      "required": false
+    },
+    {
+      "id": "minecraft:mob_attack",
+      "required": false
+    },
+    {
+      "id": "plantz:piercing_projectile",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "loader": "forge:separate_transforms",
+ "base": {
+  "parent": "plantz:block/lawn_flamingo"
+ },
+ "perspectives": {
+  "fixed": {
+   "parent": "plantz:item/part/lawn_flamingo_flat"
+  },
+  "gui": {
+   "parent": "plantz:item/part/lawn_flamingo_flat"
+  },
+  "ground": {
+   "parent": "plantz:item/part/lawn_flamingo_flat"
+  }
+ }
+}

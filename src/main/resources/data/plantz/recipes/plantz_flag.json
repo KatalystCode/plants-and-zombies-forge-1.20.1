@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "***",
+  "*#*",
+  "***"
+ ],
+ "key": {
+  "#": {
+   "item": "plantz:brainz_flag"
+  },
+  "*": {
+   "item": "plantz:sun"
+  }
+ },
+ "result": {
+  "item": "plantz:plantz_flag"
+ }
+}

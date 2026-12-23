@@ -1,0 +1,38 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "name": "plantz:baron_staff",
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.6,
+        "max": 0.9
+       },
+       "function": "minecraft:set_damage"
+      }
+     ]
+    }
+   ],
+   "rolls": 1,
+   "conditions": [
+    {
+     "entity": "killer",
+     "predicate": {
+      "type": "#plantz:drop_loot_when_killed_by"
+     },
+     "condition": "minecraft:entity_properties"
+    },
+    {
+     "chance": 0.04,
+     "condition": "minecraft:random_chance"
+    }
+   ]
+  }
+ ]
+}

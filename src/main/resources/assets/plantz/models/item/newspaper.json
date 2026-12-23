@@ -1,0 +1,59 @@
+{
+ "parent": "plantz:item/newspaper/item",
+ "overrides": [
+  {
+   "predicate": {
+    "plantz:newspaper": 0.1
+   },
+   "model": "plantz:item/newspaper/reading_1"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.2
+   },
+   "model": "plantz:item/newspaper/reading_2"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.3
+   },
+   "model": "plantz:item/newspaper/reading_3"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.4
+   },
+   "model": "plantz:item/newspaper/reading_4"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.5
+   },
+   "model": "plantz:item/newspaper/reading_5"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.6
+   },
+   "model": "plantz:item/newspaper/reading_6"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.7
+   },
+   "model": "plantz:item/newspaper/reading_7"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 0.8
+   },
+   "model": "plantz:item/newspaper/reading_8"
+  },
+  {
+   "predicate": {
+    "plantz:newspaper": 1.0
+   },
+   "model": "plantz:item/newspaper/newspaper"
+  }
+ ]
+}

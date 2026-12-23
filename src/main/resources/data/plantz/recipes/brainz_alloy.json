@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "brainz_alloy",
+ "ingredients": [
+  {
+   "item": "plantz:brain"
+  },
+  {
+   "item": "minecraft:gold_ingot"
+  },
+  {
+   "item": "minecraft:copper_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
+  }
+ ],
+ "result": {
+  "count": 1,
+  "item": "plantz:brainz_alloy"
+ }
+}
