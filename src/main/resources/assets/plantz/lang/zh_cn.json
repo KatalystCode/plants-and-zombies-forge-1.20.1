@@ -484,5 +484,13 @@
   "block.plantz.lawn_flamingo": "草坪火烈鸟",
   "block.plantz.sun_battery": "太阳能电池",
   "item.plantz.music_disc_grassy_groove.desc": "joshxviii - Grassy Groove",
-  "entity.plantz.marigold.color": "%s金盏花"
+  "entity.plantz.marigold.color": "%s金盏花",
+  "component.plantz.almanac": "主人：%s",
+  "item.plantz.almanac": "图鉴",
+  "gui.plantz.almanac": "图鉴",
+  "gui.plantz.almanac.not_owner": "这本图鉴属于其他人",
+  "gui.plantz.almanac.duplicate": "%s已在图鉴中",
+  "gui.plantz.almanac.tab.seed_packets": "种子包",
+  "gui.plantz.almanac.tab.zombies": "僵尸名录",
+  "gui.plantz.almanac.tab.info": "信息"
 }

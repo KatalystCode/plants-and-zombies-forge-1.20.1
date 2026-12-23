@@ -23,6 +23,8 @@ import net.minecraftforge.registries.RegistryObject
 object PazMenus {
     val MENUS: DeferredRegister<MenuType<*>> = DeferredRegister.create(ForgeRegistries.MENU_TYPES, "plantz")
     val LETTER: RegistryObject<MenuType<LetterMenu>> = MENUS.register("letter") { menu { id, inv, b -> LetterMenu(id, inv, b.readVarInt()) } }
+    val ALMANAC: RegistryObject<MenuType<joshxviii.plantz.almanac.AlmanacMenu>> = MENUS.register("almanac") {
+        menu { id, inv, b -> joshxviii.plantz.almanac.AlmanacMenu(id, inv, b.readVarInt()) } }
     val MAILBOX: RegistryObject<MenuType<MailboxMenu>> = MENUS.register("mailbox") { menu { id, inv, b -> MailboxMenu(id, inv, MailboxData.read(b), SimpleContainer(5)) } }
     val COLLECTION_BOX: RegistryObject<MenuType<MailCollectionBoxMenu>> = MENUS.register("collection_box") {
         menu { id, inv, b -> MailCollectionBoxMenu(id, inv, MailCollectionBoxData.read(b), SimpleContainer(10)) } }

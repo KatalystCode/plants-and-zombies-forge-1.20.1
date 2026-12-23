@@ -81,6 +81,8 @@ open class PlantRenderer(context: EntityRendererProvider.Context, model: PlantMo
     companion object {
         const val TEXTURE_PATH = PlantRenderState.TEXTURE_PATH
         private val cache = HashMap<String, ResourceLocation?>()
+        /** Set while the almanac draws a plant you haven't found yet: only its shape, no glow or pumpkin. */
+        var silhouette = false
 
         fun baseFor(entity: Plant): String {
             val name = ForgeRegistries.ENTITY_TYPES.getKey(entity.type)?.path ?: "peashooter"
@@ -173,7 +175,7 @@ class EmissivePlantLayer(parent: net.minecraft.client.renderer.entity.RenderLaye
     net.minecraft.client.renderer.entity.layers.RenderLayer<Plant, PlantModel>(parent) {
     override fun render(poseStack: PoseStack, buffers: MultiBufferSource, light: Int, entity: Plant, limbSwing: Float, limbSwingAmount: Float,
                         partialTick: Float, ageInTicks: Float, netHeadYaw: Float, headPitch: Float) {
-        if (entity.isInvisible) return
+        if (entity.isInvisible || PlantRenderer.silhouette) return
         val tex = PlantRenderer.resolveOptional(PlantRenderer.baseFor(entity), PlantRenderer.suffixesFor(entity), "emissive") ?: return
         parentModel.renderToBuffer(poseStack, buffers.getBuffer(joshxviii.plantz.client.renderer.PazRenderTypes.glow(tex)), 0xF000F0,
             net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY, 1f, 1f, 1f, 1f)
@@ -185,7 +187,7 @@ class SunGlowLayer(parent: net.minecraft.client.renderer.entity.RenderLayerParen
     net.minecraft.client.renderer.entity.layers.RenderLayer<Plant, PlantModel>(parent) {
     override fun render(poseStack: PoseStack, buffers: MultiBufferSource, light: Int, entity: Plant, limbSwing: Float, limbSwingAmount: Float,
                         partialTick: Float, ageInTicks: Float, netHeadYaw: Float, headPitch: Float) {
-        if (entity.isInvisible) return
+        if (entity.isInvisible || PlantRenderer.silhouette) return
         val alpha = PlantRenderer.glowPercent(entity)
         if (alpha <= 0f) return
         val tex = PlantRenderer.resolveOptional(PlantRenderer.baseFor(entity), PlantRenderer.suffixesFor(entity), "glow") ?: return
@@ -202,7 +204,7 @@ class PumpkinArmorLayer(context: EntityRendererProvider.Context, parent: net.min
     private val state = PlantRenderState()
     override fun render(poseStack: PoseStack, buffers: MultiBufferSource, light: Int, entity: Plant, limbSwing: Float, limbSwingAmount: Float,
                         partialTick: Float, ageInTicks: Float, netHeadYaw: Float, headPitch: Float) {
-        if (!entity.hasPumpkinArmor() || entity.isInvisible) return
+        if (!entity.hasPumpkinArmor() || entity.isInvisible || PlantRenderer.silhouette) return
         poseStack.pushPose()
         val onHat = parentModel.applyLocatorHat(poseStack)
         if (onHat) poseStack.translate(0.0f, -1.501f, 0.0f)

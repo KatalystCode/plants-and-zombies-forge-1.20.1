@@ -164,6 +164,7 @@ object PazItems {
     val MAIL_COLLECTION_BOX_BLOCK_ENTITY: RegistryObject<net.minecraft.world.level.block.entity.BlockEntityType<joshxviii.plantz.block.MailCollectionBoxEntity>> = BLOCK_ENTITIES.register("mail_collection_box") {
         net.minecraft.world.level.block.entity.BlockEntityType.Builder.of({ p, s -> joshxviii.plantz.block.MailCollectionBoxEntity(p, s) }, MAIL_COLLECTION_BOX.get()).build(null) }
     val LETTER: RegistryObject<Item> = ITEMS.register("letter") { joshxviii.plantz.mail.LetterItem(Item.Properties().stacksTo(1)) }
+    val ALMANAC: RegistryObject<Item> = ITEMS.register("almanac") { joshxviii.plantz.almanac.AlmanacItem(Item.Properties().stacksTo(1)) }
     val SUN_BOTTLE: RegistryObject<Item> = ITEMS.register("sun_bottle") { SunBottleItem(Item.Properties().craftRemainder(Items.GLASS_BOTTLE)) }
     val SUN_BATTERY_BLOCK: RegistryObject<Block> = BLOCKS.register("sun_battery") {
         joshxviii.plantz.block.SunBatteryBlock(BlockBehaviour.Properties.of().sound(SoundType.COPPER).strength(0.25f).noOcclusion().noLootTable()
@@ -217,14 +218,14 @@ object PazItems {
         if (experimental) put(SUN_STAFF)
         put(BARON_STAFF)
         if (split) ForgeRegistries.BLOCKS.values.filter { it is DoorBlock && it.defaultBlockState().`is`(net.minecraft.tags.BlockTags.DOORS) }.forEach { add(DoorShieldItem.stackFor(it)) } else put(DOOR_SHIELD)
-        put(BRAINZ_FLAG_ITEM, PLANTZ_FLAG_ITEM, TACO, LETTER)
+        put(BRAINZ_FLAG_ITEM, PLANTZ_FLAG_ITEM, TACO, ALMANAC, LETTER)
         if (split) with(joshxviii.plantz.raid.WaveType) { listOf("bucket_brigade", "halftime_showdown", "disco_party", "winter_wonderland", "pirate_invasion", "robo_army", "league_of_awesome", "zomboween").mapNotNull { byName(it) } }.forEach { add(RewardLetterItem.create(it)) }
         put(MUSIC_DISC_GRASSY_GROOVE)
         put(*BALLOONS.values.toTypedArray()); put(*MAILBOX_ITEMS.values.toTypedArray()); put(MAIL_COLLECTION_BOX_ITEM); if (experimental) put(BRAINZIUM); put(BRAINZ_ALLOY)
         put(*ALLOY_ITEMS.filterKeys { it != "smooth_brainz_alloy_block" }.values.toTypedArray()) // upstream leaves the smooth one out of the tab
         put(SUN_BATTERY); if (experimental) put(TIME_MACHINE_ITEM)
         put(GRAVESTONE_ITEM); put(*GARDEN_GNOME_ITEMS.toTypedArray()); put(LAWN_FLAMINGO_ITEM)
-        if (split && experimental) put(ZombieSpawnEggs.GNOME)
+        if (split) put(ZombieSpawnEggs.GNOME)
         if (split && experimental) with(joshxviii.plantz.PazEntities) { listOf(ZOMBIE_TURRET.get(), ELECTRO_TURRET.get(), ZOMBIE_DRONE.get(), LAWN_MOWER.get()) }.forEach { add(BlueprintItem.stackFor(it)) }
     }
 }

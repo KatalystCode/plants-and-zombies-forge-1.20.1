@@ -11,6 +11,7 @@ object MailClient {
     fun onResponse(m: MailResponseMessage) { menu?.let { it.response = m.message; it.responseTime = 30 } }
     fun registerScreens() {
         MenuScreens.register(PazMenus.LETTER.get(), ::LetterScreen)
+        MenuScreens.register(PazMenus.ALMANAC.get(), ::AlmanacScreen)
         MenuScreens.register(PazMenus.TIME_MACHINE.get(), ::TimeMachineScreen)
         MenuScreens.register(PazMenus.MAILBOX.get(), ::MailboxScreen)
         MenuScreens.register(PazMenus.COLLECTION_BOX.get(), ::MailCollectionBoxScreen)

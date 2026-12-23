@@ -484,5 +484,13 @@
   "block.plantz.lawn_flamingo": "Flamingo de Jardim",
   "block.plantz.sun_battery": "Bateria Solar",
   "item.plantz.music_disc_grassy_groove.desc": "joshxviii - Grassy Groove",
-  "entity.plantz.marigold.color": "Calêndula %s"
+  "entity.plantz.marigold.color": "Calêndula %s",
+  "component.plantz.almanac": "Pertencente a %s",
+  "item.plantz.almanac": "Almanaque",
+  "gui.plantz.almanac": "Almanaque",
+  "gui.plantz.almanac.not_owner": "Este almanaque pertence a outra pessoa",
+  "gui.plantz.almanac.duplicate": "%s já está no Almanaque",
+  "gui.plantz.almanac.tab.seed_packets": "Pacotes de Sementes",
+  "gui.plantz.almanac.tab.zombies": "Bestiário Zumbi",
+  "gui.plantz.almanac.tab.info": "Informação"
 }

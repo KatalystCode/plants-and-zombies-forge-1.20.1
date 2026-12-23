@@ -5,7 +5,7 @@ issueTrackerURL="https://github.com/KatalystCode/plants-and-zombies-forge-1.20.1
 
 [[mods]]
 modId="plantz"
-version="0.15.0"
+version="0.15.1"
 displayName="Plants & Zombies (Unofficial Forge Port)"
 logoFile="icon.png"
 authors="joshxviii, PopsicleNate, PatrikaVGM (original mod); KatalystCode (Forge 1.20.1 port)"

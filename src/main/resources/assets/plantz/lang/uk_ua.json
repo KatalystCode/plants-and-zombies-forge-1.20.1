@@ -484,5 +484,13 @@
   "block.plantz.golden_garden_gnome": "Золотий садовий гном",
   "block.plantz.lawn_flamingo": "Фламінго для лужка",
   "block.plantz.sun_battery": "Сонячний накопичувач",
-  "item.plantz.music_disc_grassy_groove.desc": "joshxviii — Grassy Groove"
+  "item.plantz.music_disc_grassy_groove.desc": "joshxviii — Grassy Groove",
+  "component.plantz.almanac": "Належить %s",
+  "item.plantz.almanac": "Альманах",
+  "gui.plantz.almanac": "Альманах",
+  "gui.plantz.almanac.not_owner": "Цей альманах належить комусь іншому",
+  "gui.plantz.almanac.duplicate": "%s уже в альманасі",
+  "gui.plantz.almanac.tab.seed_packets": "Пакети з насінням",
+  "gui.plantz.almanac.tab.zombies": "Зомбобестіарій",
+  "gui.plantz.almanac.tab.info": "Інформація"
 }

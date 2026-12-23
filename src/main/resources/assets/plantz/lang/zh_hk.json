@@ -484,5 +484,13 @@
   "block.plantz.lawn_flamingo": "草坪紅鶴",
   "block.plantz.sun_battery": "太陽能電池",
   "item.plantz.music_disc_grassy_groove.desc": "joshxviii - Grassy Groove",
-  "entity.plantz.marigold.color": "%s金盞花"
+  "entity.plantz.marigold.color": "%s金盞花",
+  "component.plantz.almanac": "主人：%s",
+  "item.plantz.almanac": "郊區年鑑",
+  "gui.plantz.almanac": "郊區年鑑",
+  "gui.plantz.almanac.not_owner": "這本郊區年鑑屬於其他人",
+  "gui.plantz.almanac.duplicate": "%s 已在郊區年鑑中",
+  "gui.plantz.almanac.tab.seed_packets": "種子包",
+  "gui.plantz.almanac.tab.zombies": "殭屍名錄",
+  "gui.plantz.almanac.tab.info": "資訊"
 }

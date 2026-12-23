@@ -27,8 +27,7 @@ Features that are unfinished in 1.5.2 (Citron, Royal Sunflower, Gnomes, Lawn Mow
 
 - It runs on Forge 1.20.1, so all code that touches Minecraft was rewritten for that version.
 - Newer vanilla blocks, items and sounds that 1.20.1 lacks have stand-ins, for example a feather instead of a wind charge in the balloon recipe. With [Vanilla Backport](https://www.curseforge.com/minecraft/mc-mods/vanillabackport) or Trials installed, the newer ones are used automatically.
-- Doom-shrooms don't destroy blocks by default. Set `doomShroomBreaksBlocks` to `true` in `config/plants-and-zombies/paz-server.json` for the original behaviour.
-- The Almanac, a creative-only preview in 1.5.2, is left out until the original releases it properly.
+- Added a config option to stop Doom-shrooms from destroying blocks: set `doomShroomBreaksBlocks` to `false` in `config/plants-and-zombies/paz-server.json`. It is on by default, to match the original mod.
 - A few small bug fixes, some of them made by the original author after 1.5.2.
 
 ## Requirements

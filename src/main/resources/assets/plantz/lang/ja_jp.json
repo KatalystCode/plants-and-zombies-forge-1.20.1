@@ -484,5 +484,13 @@
   "block.plantz.lawn_flamingo": "フラミンゴの置物",
   "block.plantz.sun_battery": "太陽電池",
   "item.plantz.music_disc_grassy_groove.desc": "joshxviii - Grassy Groove",
-  "entity.plantz.marigold.color": "%sのマリーゴールド"
+  "entity.plantz.marigold.color": "%sのマリーゴールド",
+  "component.plantz.almanac": "所有者：%s",
+  "item.plantz.almanac": "田舎ぐらし図鑑",
+  "gui.plantz.almanac": "田舎ぐらし図鑑",
+  "gui.plantz.almanac.not_owner": "この田舎ぐらし図鑑は他の人のものです",
+  "gui.plantz.almanac.duplicate": "%sはすでに田舎ぐらし図鑑にあります",
+  "gui.plantz.almanac.tab.seed_packets": "シードパケット",
+  "gui.plantz.almanac.tab.zombies": "ゾンビ事典",
+  "gui.plantz.almanac.tab.info": "情報"
 }

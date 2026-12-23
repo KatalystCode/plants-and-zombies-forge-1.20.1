@@ -44,8 +44,8 @@ data class ServerConfig(
         "plantz:grave_buster" to 3, "plantz:pumpkin" to 6, "plantz:squash" to 4),
     var graveStoneActivationRange: Double = 24.0,
     var enableExperimentalFeatures: Boolean = false,
-    /** Port only (upstream always breaks blocks). Off by default. When on, the mobGriefing rule still applies, as for creepers. */
-    var doomShroomBreaksBlocks: Boolean = false,
+    /** Port only: turn it off to keep Doom-shrooms from destroying blocks. When on, the mobGriefing rule still applies, as for creepers. */
+    var doomShroomBreaksBlocks: Boolean = true,
 )
 
 /** Upstream PazConfig.ClientConfig (config/plants-and-zombies/paz-client.json), changed in game with /pz options. */

@@ -511,5 +511,13 @@
   "item.plantz.music_disc_grassy_groove.desc": "joshxviii - Grassy Groove",
   "item.minecraft.tipped_arrow.effect.hypnotize": "Arrow of Hypnosis",
   "item.minecraft.tipped_arrow.effect.buttered": "Arrow of Butter",
-  "item.minecraft.tipped_arrow.effect.electrified": "Arrow of Electricity"
+  "item.minecraft.tipped_arrow.effect.electrified": "Arrow of Electricity",
+  "component.plantz.almanac": "Owned by %s",
+  "item.plantz.almanac": "Almanac",
+  "gui.plantz.almanac": "Almanac",
+  "gui.plantz.almanac.not_owner": "This almanac belongs to someone else",
+  "gui.plantz.almanac.duplicate": "%s is already in the Almanac",
+  "gui.plantz.almanac.tab.seed_packets": "Seed Packets",
+  "gui.plantz.almanac.tab.zombies": "Zombie Bestiary",
+  "gui.plantz.almanac.tab.info": "Information"
 }

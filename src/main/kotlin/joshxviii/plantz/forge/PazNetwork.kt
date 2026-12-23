@@ -34,6 +34,8 @@ object PazNetwork {
         toServer(4, SendMail::class.java, { m, b -> b.writeBlockPos(m.target) }, { SendMail(it.readBlockPos()) }) { p, m -> MailNetwork.onSend(p, m.target) }
         toServer(5, SelectMailbox::class.java, { m, b -> b.writeNullable(m.target) { buf, t -> buf.writeBlockPos(t) } }, { SelectMailbox(it.readNullable { b -> b.readBlockPos() }) }) { p, m -> MailNetwork.onSelect(p, m.target) }
         toServer(6, UpdateLetter::class.java, { m, b -> b.writeVarInt(m.hand); m.data.write(b) }, { UpdateLetter(it.readVarInt(), LetterData.read(it)) }) { p, m -> MailNetwork.onLetter(p, m.hand, m.data) }
+        toServer(7, AlmanacButton::class.java, { m, b -> b.writeVarInt(m.containerId); b.writeVarInt(m.button) }, { AlmanacButton(it.readVarInt(), it.readVarInt()) }) { p, m ->
+            (p.containerMenu as? joshxviii.plantz.almanac.AlmanacMenu)?.takeIf { it.containerId == m.containerId && it.stillValid(p) }?.onButton(m.button) }
         toClient(8, OpenOptions::class.java, { _, _ -> }, { OpenOptions }) { joshxviii.plantz.client.gui.PazOptionsScreen.open() }
         toClient(9, ServerConfigSync::class.java, { m, b -> b.writeUtf(m.json, 262144) }, { ServerConfigSync(it.readUtf(262144)) }) { joshxviii.plantz.PazConfig.sync(it.json) }
         toServer(10, ReleaseLawnMower::class.java, { m, b -> b.writeVarInt(m.id) }, { ReleaseLawnMower(it.readVarInt()) }) { p, m ->
@@ -46,6 +48,7 @@ object PazNetwork {
     class SendMail(val target: BlockPos)
     class SelectMailbox(val target: BlockPos?)
     class UpdateLetter(val hand: Int, val data: LetterData)
+    class AlmanacButton(val containerId: Int, val button: Int)
 
     private fun <T : Any> toClient(id: Int, type: Class<T>, write: (T, FriendlyByteBuf) -> Unit, read: (FriendlyByteBuf) -> T, handle: (T) -> Unit) =
         CHANNEL.registerMessage(id, type, write, read, { m, ctx -> ctx.get().enqueueWork { handle(m) }; ctx.get().packetHandled = true }, java.util.Optional.of(net.minecraftforge.network.NetworkDirection.PLAY_TO_CLIENT))
