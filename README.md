@@ -19,9 +19,9 @@ Port to Forge 1.20.1: **KatalystCode**, written with the help of Claude (Anthrop
 
 ## What's in it
 
-The aim is a faithful port: the same plants, zombies, raids, blocks, items and rules as the latest release of the original, **1.5.2**. New features come to this port after the original has released them, not before.
+The aim is a faithful port: the same plants, zombies, raids, blocks, items and rules as the latest release of the original, **1.5.2**. I will try to keep this port up to date with the latest version of the original mod as it releases updates.
 
-Features that are unfinished in 1.5.2 (Citron, Royal Sunflower, Gnomes, Lawn Mower, Time Machine and its dimensions) are in the code but **switched off**, as they are there.
+Features that are unfinished in 1.5.2 (Citron, Royal Sunflower, Gnomes, Lawn Mower, Time Machine and its dimensions) are in the code but **switched off**, as they are there in the public github and not enabled yet.
 
 ### What is different from the original
 
